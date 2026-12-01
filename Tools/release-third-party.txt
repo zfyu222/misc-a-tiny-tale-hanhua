@@ -1,0 +1,17 @@
+﻿字幕生成器第三方组件
+
+CPython 3.12.10, OpenCV Python Headless 5.0.0.93, NumPy 2.5.4, Pillow 12.3.0.
+许可证见 RenderCaptions/licenses。
+https://www.python.org/downloads/release/python-31210/
+https://pypi.org/project/opencv-python-headless/5.0.0.93/
+https://github.com/opencv/opencv-python
+https://github.com/opencv/opencv_3rdparty
+https://pypi.org/project/numpy/2.5.4/
+https://pypi.org/project/pillow/12.3.0/
+生成器采用 PyInstaller 6.21.0，适用 bootloader 分发例外条款。
+https://pyinstaller.org/en/v6.21.0/license.html
+
+安装器首次联网获取 imageio-ffmpeg 0.8.2 发行包中的 FFmpeg，用于读取和生成本机视频。
+FFmpeg 由上游发布，补丁 ZIP 不包含该发行包。
+https://pypi.org/project/imageio-ffmpeg/0.8.2/
+https://www.ffmpeg.org/legal.html

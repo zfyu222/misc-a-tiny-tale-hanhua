@@ -1,0 +1,67 @@
+diff --git a/.agents/skills/game-release-patch/scripts/create_release_patch.py b/.agents/skills/game-release-patch/scripts/create_release_patch.py
+index 721b5f1..841e424 100644
+--- a/.agents/skills/game-release-patch/scripts/create_release_patch.py
++++ b/.agents/skills/game-release-patch/scripts/create_release_patch.py
+@@ -104,0 +105,2 @@ def make_guide(args: argparse.Namespace, version: str, changelog: str) -> str:
++        if getattr(args, "mirror_code", None):
++            downloads += f"\n提取码：{args.mirror_code}"
+@@ -106 +108,3 @@ def make_guide(args: argparse.Namespace, version: str, changelog: str) -> str:
+-    if args.feedback_url: downloads+=f"\n有问题请反馈至【腾讯文档】{args.feedback_name}\n{args.feedback_url}"
++    if args.feedback_url:
++        service = getattr(args, "feedback_service", "腾讯文档")
++        downloads += f"\n有问题请反馈至【{service}】{args.feedback_name}\n{args.feedback_url}"
+@@ -157,0 +162 @@ def main() -> int:
++    parser.add_argument("--mirror-code")
+@@ -159,0 +165 @@ def main() -> int:
++    parser.add_argument("--feedback-service", choices=("腾讯文档", "GitHub Issues"), default="腾讯文档")
+@@ -160,0 +167,2 @@ def main() -> int:
++    parser.add_argument("--installer-auxiliary", action="append", default=[], metavar="SOURCE=DESTINATION")
++    parser.add_argument("--installer-entry", default="patch.ps1", help="汉化工具目录下的安装入口")
+@@ -192,0 +201,13 @@ def main() -> int:
++    installer_assets = [parse_include(item, project) for item in args.installer_auxiliary]
++    helper_paths = [str(dest).casefold() for _, dest in installer_assets]
++    generated_helpers = {"汉化工具/patch.ps1", "汉化工具/config.json"}
++    if (len(set(helper_paths)) != len(helper_paths) or set(helper_paths) & generated_helpers
++            or any(dest.parts[0] != "汉化工具" or len(dest.parts) < 2
++                   for _, dest in installer_assets)):
++        parser.error("自定义安装辅助文件需要汉化工具目录下的独立路径")
++    if not re.fullmatch(r"[A-Za-z0-9_-]+\.ps1", args.installer_entry):
++        parser.error("无效的安装脚本入口")
++    if args.installer_entry != "patch.ps1" and f"汉化工具/{args.installer_entry.casefold()}" not in helper_paths:
++        parser.error("自定义安装入口缺少对应的辅助文件")
++    if installer_assets and not args.installer_config:
++        parser.error("安装辅助文件需要脚本安装模式")
+@@ -224 +245,2 @@ def main() -> int:
+-            target.write_text('@echo off\nchcp 65001 >nul\npowershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0汉化工具\\patch.ps1" -Action '+action+'\nif errorlevel 1 echo 操作失败，请查看上方提示。\npause\n',encoding='utf-8',newline='\r\n')
++            entry = args.installer_entry
++            target.write_text('@echo off\nchcp 65001 >nul\npowershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0汉化工具\\'+entry+'" -Action '+action+'\nset "patchExit=%errorlevel%"\nif not "%patchExit%"=="0" echo 操作失败，请查看上方提示。\npause\nexit /b %patchExit%\n',encoding='utf-8',newline='\r\n')
+@@ -228,0 +251,5 @@ def main() -> int:
++        for source, relative in installer_assets:
++            target = payload_root.joinpath(*relative.parts)
++            target.parent.mkdir(parents=True, exist_ok=True)
++            shutil.copy2(source, target)
++            helpers.append(target)
+diff --git a/.agents/skills/game-release-patch/scripts/player_installer.ps1 b/.agents/skills/game-release-patch/scripts/player_installer.ps1
+index 496faf8..b036db2 100644
+--- a/.agents/skills/game-release-patch/scripts/player_installer.ps1
++++ b/.agents/skills/game-release-patch/scripts/player_installer.ps1
+@@ -1 +1 @@
+-param([ValidateSet('install','uninstall')][string]$Action,[switch]$NoLaunch)
++param([ValidateSet('install','uninstall')][string]$Action,[switch]$NoLaunch,[string]$ManifestPath='PATCH_MANIFEST.json')
+@@ -44 +44 @@ try {
+-    $manifest=Get-Content -LiteralPath (Join-Path $root 'PATCH_MANIFEST.json') -Raw -Encoding UTF8|ConvertFrom-Json
++    $manifest=Get-Content -LiteralPath (Within $root $ManifestPath) -Raw -Encoding UTF8|ConvertFrom-Json
+@@ -46 +46 @@ try {
+-    $originalPaths=@{};foreach($known in $config.originals) { $originalPaths[$known.path]=$true }
++    $originalPaths=@{};foreach($known in $config.originals) { $originalPaths[$known.path]=$known.sha256 }
+@@ -75,0 +76,10 @@ try {
++        if ($config.strict_original_hashes) {
++            foreach ($file in $manifest.files) {
++                $target=Within $root $file.path
++                if ($oldPaths.ContainsKey($target)) { continue }
++                $prior=Digest $target
++                if ($prior -ne $originalPaths[$file.path]) {
++                    throw "游戏文件与支持的版本不匹配：$($file.path)"
++                }
++            }
++        }

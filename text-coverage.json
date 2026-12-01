@@ -1,0 +1,25 @@
+{
+  "engine": "UE4.22",
+  "packages": {
+    "filtered": 7498,
+    "parsed": 1354
+  },
+  "failures": [],
+  "opaque_exports": [],
+  "excluded_candidates": {
+    "string": 11052,
+    "bytecode": 58,
+    "property": 239
+  },
+  "records": 5547,
+  "unique_source_strings": 2258,
+  "text_types": {
+    "界面枚举名称": 13,
+    "蓝图显示文本": 315,
+    "显示文本": 496,
+    "说话人或道具名称": 2255,
+    "对话": 2206,
+    "对话选项": 241,
+    "奖励界面的信件正文": 21
+  }
+}

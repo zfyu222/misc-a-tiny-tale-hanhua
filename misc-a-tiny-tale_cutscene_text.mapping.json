@@ -1,0 +1,5824 @@
+{
+  "schema": 1,
+  "source_csv_sha256": "9b56dd95fadc597be5c363767856e8b35c495fe16b78d0df2c6d7b5b22b888f1",
+  "records": 184,
+  "occurrences": 196,
+  "videos": {
+    "Cinematic_C1.mp4": {
+      "info": {
+        "file": "Cinematic_C1.mp4",
+        "source_sha256": "382998225e2d389c92898e546949dfa75ae3d505f95a723550b8ec900cd9c476",
+        "fps": 60.0,
+        "frames": 7477,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 250,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C1-001",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 330,
+          "last_sample": 540,
+          "start_frame": 315,
+          "end_frame": 555,
+          "fps": 60.0,
+          "text": "Today, I want to tell you a story.",
+          "readings": {
+            "Today, I want to tell you a story.": 8
+          },
+          "evidence": "frames/000420.jpg",
+          "evidence_frame": 420,
+          "box": [
+            593.0,
+            908.0,
+            1321.0,
+            967.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C1-001"
+          ],
+          "csv_row": 1
+        },
+        {
+          "id": "Cinematic_C1-002",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 570,
+          "last_sample": 720,
+          "start_frame": 555,
+          "end_frame": 735,
+          "fps": 60.0,
+          "text": "A tale that's very close to me.",
+          "readings": {
+            "A tale that's very close to me.": 6
+          },
+          "evidence": "frames/000570.jpg",
+          "evidence_frame": 570,
+          "box": [
+            608.0,
+            900.0,
+            1302.0,
+            969.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C1-002"
+          ],
+          "csv_row": 2
+        },
+        {
+          "id": "Cinematic_C1-003",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 810,
+          "last_sample": 960,
+          "start_frame": 795,
+          "end_frame": 975,
+          "fps": 60.0,
+          "text": "In a world where humans were no more.",
+          "readings": {
+            "In a world where humans were no more.": 6
+          },
+          "evidence": "frames/000810.jpg",
+          "evidence_frame": 810,
+          "box": [
+            495.0,
+            900.0,
+            1421.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C1-003"
+          ],
+          "csv_row": 3
+        },
+        {
+          "id": "Cinematic_C1-004",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 1050,
+          "last_sample": 1260,
+          "start_frame": 1035,
+          "end_frame": 1275,
+          "fps": 60.0,
+          "text": "Teeny tiny robots, just the size of a bug,",
+          "readings": {
+            "Teeny tiny robots, just the size of a bug,": 8
+          },
+          "evidence": "frames/001230.jpg",
+          "evidence_frame": 1230,
+          "box": [
+            495.0,
+            900.0,
+            1421.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C1-004"
+          ],
+          "csv_row": 4
+        },
+        {
+          "id": "Cinematic_C1-005",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 1290,
+          "last_sample": 1440,
+          "start_frame": 1275,
+          "end_frame": 1455,
+          "fps": 60.0,
+          "text": "lived amongst the remnants of the past.",
+          "readings": {
+            "lived amongst the remnants of the past.": 6
+          },
+          "evidence": "frames/001290.jpg",
+          "evidence_frame": 1290,
+          "box": [
+            493.0,
+            902.0,
+            1421.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C1-005"
+          ],
+          "csv_row": 5
+        },
+        {
+          "id": "Cinematic_C1-006",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 1530,
+          "last_sample": 1710,
+          "start_frame": 1515,
+          "end_frame": 1725,
+          "fps": 60.0,
+          "text": "Buddy, who lived atop the highest peak in the village,",
+          "readings": {
+            "Buddy, who lived atop the highest peak in the village,": 7
+          },
+          "evidence": "frames/001680.jpg",
+          "evidence_frame": 1680,
+          "box": [
+            348.0,
+            902.0,
+            1568.0,
+            969.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-006"
+          ],
+          "csv_row": 6
+        },
+        {
+          "id": "Cinematic_C1-007",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 1740,
+          "last_sample": 1830,
+          "start_frame": 1725,
+          "end_frame": 1845,
+          "fps": 60.0,
+          "text": "was a charming, wobbly fellow.",
+          "readings": {
+            "was a charming, wobbly fellow.": 4
+          },
+          "evidence": "frames/001740.jpg",
+          "evidence_frame": 1740,
+          "box": [
+            590.0,
+            900.0,
+            1319.0,
+            969.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C1-007"
+          ],
+          "csv_row": 7
+        },
+        {
+          "id": "Cinematic_C1-008",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 1920,
+          "last_sample": 2100,
+          "start_frame": 1905,
+          "end_frame": 2115,
+          "fps": 60.0,
+          "text": "His best friend, Bag Boy, and his...",
+          "readings": {
+            "His best friend, Bag Boy, and his...": 6,
+            "His best friend, Bag Boy, and his..": 1
+          },
+          "evidence": "frames/001980.jpg",
+          "evidence_frame": 1980,
+          "box": [
+            558.0,
+            900.0,
+            1356.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-008"
+          ],
+          "csv_row": 8
+        },
+        {
+          "id": "Cinematic_C1-009",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 2130,
+          "last_sample": 2280,
+          "start_frame": 2115,
+          "end_frame": 2295,
+          "fps": 60.0,
+          "text": "peculiar cat lived next door.",
+          "readings": {
+            "peculiar cat lived next door.": 6
+          },
+          "evidence": "frames/002220.jpg",
+          "evidence_frame": 2220,
+          "box": [
+            634.0,
+            906.0,
+            1276.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C1-009"
+          ],
+          "csv_row": 9
+        },
+        {
+          "id": "Cinematic_C1-010",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 2430,
+          "last_sample": 2700,
+          "start_frame": 2415,
+          "end_frame": 2715,
+          "fps": 60.0,
+          "text": "A small community prospered in this Garden Village for a long time.",
+          "readings": {
+            "A small community prospered in this Garden Village for a long time.": 10
+          },
+          "evidence": "frames/002430.jpg",
+          "evidence_frame": 2430,
+          "box": [
+            177.0,
+            906.0,
+            1730.0,
+            965.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C1-010"
+          ],
+          "csv_row": 10
+        },
+        {
+          "id": "Cinematic_C1-011",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 2730,
+          "last_sample": 2820,
+          "start_frame": 2715,
+          "end_frame": 2835,
+          "fps": 60.0,
+          "text": "Home, it was to them!",
+          "readings": {
+            "Home, it was to them!": 4
+          },
+          "evidence": "frames/002760.jpg",
+          "evidence_frame": 2760,
+          "box": [
+            699.0,
+            902.0,
+            1217.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C1-011"
+          ],
+          "csv_row": 11
+        },
+        {
+          "id": "Cinematic_C1-012",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 2940,
+          "last_sample": 3000,
+          "start_frame": 2925,
+          "end_frame": 3015,
+          "fps": 60.0,
+          "text": "But that's the thing about home,",
+          "readings": {
+            "But that's the thing about home,": 3
+          },
+          "evidence": "frames/002940.jpg",
+          "evidence_frame": 2940,
+          "box": [
+            586.0,
+            898.0,
+            1328.0,
+            967.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C1-012"
+          ],
+          "csv_row": 12
+        },
+        {
+          "id": "Cinematic_C1-013",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 3030,
+          "last_sample": 3150,
+          "start_frame": 3015,
+          "end_frame": 3165,
+          "fps": 60.0,
+          "text": "it can warp your view of the world around you.",
+          "readings": {
+            "it can warp your view of the world around you.": 5
+          },
+          "evidence": "frames/003120.jpg",
+          "evidence_frame": 3120,
+          "box": [
+            420.0,
+            898.0,
+            1494.0,
+            971.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C1-013"
+          ],
+          "csv_row": 13
+        },
+        {
+          "id": "Cinematic_C1-014",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 3210,
+          "last_sample": 3420,
+          "start_frame": 3195,
+          "end_frame": 3435,
+          "fps": 60.0,
+          "text": "And that's exactly what began to trouble Bag Boy.",
+          "readings": {
+            "And that's exactly what began to trouble Bag Boy.": 7,
+            "And that's exactly what-began to trouble Bag Boy.": 1
+          },
+          "evidence": "frames/003270.jpg",
+          "evidence_frame": 3270,
+          "box": [
+            383.0,
+            900.0,
+            1529.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C1-014"
+          ],
+          "csv_row": 14
+        },
+        {
+          "id": "Cinematic_C1-015",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 3480,
+          "last_sample": 3660,
+          "start_frame": 3465,
+          "end_frame": 3675,
+          "fps": 60.0,
+          "text": "You see, Bag Boy wasn't like the others in the village.",
+          "readings": {
+            "You see, Bag Boy wasn't like the others in the village.": 7
+          },
+          "evidence": "frames/003570.jpg",
+          "evidence_frame": 3570,
+          "box": [
+            346.0,
+            902.0,
+            1568.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-015"
+          ],
+          "csv_row": 15
+        },
+        {
+          "id": "Cinematic_C1-016",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 3720,
+          "last_sample": 3810,
+          "start_frame": 3705,
+          "end_frame": 3825,
+          "fps": 60.0,
+          "text": "His look was different,",
+          "readings": {
+            "His look was different,": 3,
+            "His-look was different,": 1
+          },
+          "evidence": "frames/003810.jpg",
+          "evidence_frame": 3810,
+          "box": [
+            692.0,
+            901.0,
+            1222.0,
+            966.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C1-016"
+          ],
+          "csv_row": 16
+        },
+        {
+          "id": "Cinematic_C1-017",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 3840,
+          "last_sample": 3900,
+          "start_frame": 3825,
+          "end_frame": 3915,
+          "fps": 60.0,
+          "text": "his voice was different,",
+          "readings": {
+            "his voice was different,": 3
+          },
+          "evidence": "frames/003870.jpg",
+          "evidence_frame": 3870,
+          "box": [
+            685.0,
+            899.0,
+            1232.0,
+            970.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C1-017"
+          ],
+          "csv_row": 17
+        },
+        {
+          "id": "Cinematic_C1-018",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 3930,
+          "last_sample": 4110,
+          "start_frame": 3915,
+          "end_frame": 4125,
+          "fps": 60.0,
+          "text": "and even his dance was different.",
+          "readings": {
+            "and even his dance was different.": 7
+          },
+          "evidence": "frames/004050.jpg",
+          "evidence_frame": 4050,
+          "box": [
+            567.0,
+            902.0,
+            1349.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-018"
+          ],
+          "csv_row": 18
+        },
+        {
+          "id": "Cinematic_C1-019",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 4140,
+          "last_sample": 4410,
+          "start_frame": 4125,
+          "end_frame": 4425,
+          "fps": 60.0,
+          "text": "Well, one starry night far off into the distance,",
+          "readings": {
+            "Well, one starry night far off into the distance,": 10
+          },
+          "evidence": "frames/004230.jpg",
+          "evidence_frame": 4230,
+          "box": [
+            430.0,
+            906.0,
+            1486.0,
+            965.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C1-019"
+          ],
+          "csv_row": 19
+        },
+        {
+          "id": "Cinematic_C1-020",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 4440,
+          "last_sample": 4620,
+          "start_frame": 4425,
+          "end_frame": 4635,
+          "fps": 60.0,
+          "text": "a bright explosion flew light into the sky!",
+          "readings": {
+            "a bright explosion flew light into the sky!": 7
+          },
+          "evidence": "frames/004530.jpg",
+          "evidence_frame": 4530,
+          "box": [
+            489.0,
+            904.0,
+            1427.0,
+            965.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-020"
+          ],
+          "csv_row": 20
+        },
+        {
+          "id": "Cinematic_C1-021",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 4710,
+          "last_sample": 5010,
+          "start_frame": 4695,
+          "end_frame": 5025,
+          "fps": 60.0,
+          "text": "Down came golden, shiny objects that rained through many lands.",
+          "readings": {
+            "Down came golden, shiny objects that rained through many lands.": 11
+          },
+          "evidence": "frames/004950.jpg",
+          "evidence_frame": 4950,
+          "box": [
+            195.0,
+            898.0,
+            1717.0,
+            971.0
+          ],
+          "occurrences": 11,
+          "sample_ids": [
+            "Cinematic_C1-021"
+          ],
+          "csv_row": 21
+        },
+        {
+          "id": "Cinematic_C1-022",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 5040,
+          "last_sample": 5220,
+          "start_frame": 5025,
+          "end_frame": 5235,
+          "fps": 60.0,
+          "text": "Trash and debris scattered all around.",
+          "readings": {
+            "Trash and debris scattered all around.": 6,
+            "Trash and debris scattered all around": 1
+          },
+          "evidence": "frames/005190.jpg",
+          "evidence_frame": 5190,
+          "box": [
+            519.0,
+            906.0,
+            1397.0,
+            963.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-022"
+          ],
+          "csv_row": 22
+        },
+        {
+          "id": "Cinematic_C1-023",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 5310,
+          "last_sample": 5460,
+          "start_frame": 5295,
+          "end_frame": 5475,
+          "fps": 60.0,
+          "text": "Bag Boy used this opportunity.",
+          "readings": {
+            "Bag Boy used this opportunity.": 6
+          },
+          "evidence": "frames/005310.jpg",
+          "evidence_frame": 5310,
+          "box": [
+            603.0,
+            906.0,
+            1308.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C1-023"
+          ],
+          "csv_row": 23
+        },
+        {
+          "id": "Cinematic_C1-024",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 5520,
+          "last_sample": 5670,
+          "start_frame": 5505,
+          "end_frame": 5685,
+          "fps": 60.0,
+          "text": "'Haven't you ever wondered what else is out there, Buddy?'",
+          "readings": {
+            "'Haven't you ever wondered what else is out there, Buddy?'": 6
+          },
+          "evidence": "frames/005520.jpg",
+          "evidence_frame": 5520,
+          "box": [
+            290.0,
+            906.0,
+            1630.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C1-024"
+          ],
+          "csv_row": 24
+        },
+        {
+          "id": "Cinematic_C1-025",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 5700,
+          "last_sample": 5760,
+          "start_frame": 5685,
+          "end_frame": 5775,
+          "fps": 60.0,
+          "text": "'Will you join me?'",
+          "readings": {
+            "'Will you join me?'": 3
+          },
+          "evidence": "frames/005700.jpg",
+          "evidence_frame": 5700,
+          "box": [
+            744.0,
+            899.0,
+            1167.0,
+            972.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C1-025"
+          ],
+          "csv_row": 25
+        },
+        {
+          "id": "Cinematic_C1-026",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 5790,
+          "last_sample": 5850,
+          "start_frame": 5775,
+          "end_frame": 5865,
+          "fps": 60.0,
+          "text": "he said with hope.",
+          "readings": {
+            "he said with hope.": 3
+          },
+          "evidence": "frames/005790.jpg",
+          "evidence_frame": 5790,
+          "box": [
+            744.0,
+            906.0,
+            1170.0,
+            965.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C1-026"
+          ],
+          "csv_row": 26
+        },
+        {
+          "id": "Cinematic_C1-027",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 5940,
+          "last_sample": 6120,
+          "start_frame": 5925,
+          "end_frame": 6135,
+          "fps": 60.0,
+          "text": "And with a nod of his head, it was decided.",
+          "readings": {
+            "And with a nod of his head, it was decided.": 7
+          },
+          "evidence": "frames/006000.jpg",
+          "evidence_frame": 6000,
+          "box": [
+            463.0,
+            908.0,
+            1449.0,
+            959.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-027"
+          ],
+          "csv_row": 27
+        },
+        {
+          "id": "Cinematic_C1-028",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 6180,
+          "last_sample": 6300,
+          "start_frame": 6165,
+          "end_frame": 6315,
+          "fps": 60.0,
+          "text": "Once the sun dawned a new day,",
+          "readings": {
+            "Once the sun dawned a new day,": 5
+          },
+          "evidence": "frames/006210.jpg",
+          "evidence_frame": 6210,
+          "box": [
+            580.0,
+            904.0,
+            1334.0,
+            967.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C1-028"
+          ],
+          "csv_row": 28
+        },
+        {
+          "id": "Cinematic_C1-029",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 6330,
+          "last_sample": 6510,
+          "start_frame": 6315,
+          "end_frame": 6525,
+          "fps": 60.0,
+          "text": "our tiny friends' adventure would begin!",
+          "readings": {
+            "our tiny friends' adventure would begin!": 7
+          },
+          "evidence": "frames/006420.jpg",
+          "evidence_frame": 6420,
+          "box": [
+            502.0,
+            904.0,
+            1416.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-029"
+          ],
+          "csv_row": 29
+        },
+        {
+          "id": "Cinematic_C1-030",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 6810,
+          "last_sample": 6930,
+          "start_frame": 6795,
+          "end_frame": 6945,
+          "fps": 60.0,
+          "text": "If only they knew",
+          "readings": {
+            "If only they knew": 5
+          },
+          "evidence": "frames/006810.jpg",
+          "evidence_frame": 6810,
+          "box": [
+            761.0,
+            906.0,
+            1155.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C1-030"
+          ],
+          "csv_row": 30
+        },
+        {
+          "id": "Cinematic_C1-031",
+          "file": "Cinematic_C1.mp4",
+          "first_sample": 6960,
+          "last_sample": 7140,
+          "start_frame": 6945,
+          "end_frame": 7155,
+          "fps": 60.0,
+          "text": "what was truly ahead.",
+          "readings": {
+            "what was truly ahead.": 7
+          },
+          "evidence": "frames/007110.jpg",
+          "evidence_frame": 7110,
+          "box": [
+            703.0,
+            901.0,
+            1213.0,
+            966.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C1-031"
+          ],
+          "csv_row": 31
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked."
+      }
+    },
+    "Cinematic_C2.mp4": {
+      "info": {
+        "file": "Cinematic_C2.mp4",
+        "source_sha256": "a853aac77aedfca7211275894ff4395e7e65622576b4bf9d2f311bfb6905b7b7",
+        "fps": 60.0,
+        "frames": 4756,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 159,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C2-001",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 90,
+          "last_sample": 180,
+          "start_frame": 75,
+          "end_frame": 195,
+          "fps": 60.0,
+          "text": "After repairing the first gate,",
+          "readings": {
+            "After repairing the first gate,": 4
+          },
+          "evidence": "frames/000120.jpg",
+          "evidence_frame": 120,
+          "box": [
+            625.0,
+            904.0,
+            1291.0,
+            967.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C2-001"
+          ],
+          "csv_row": 32
+        },
+        {
+          "id": "Cinematic_C2-002",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 210,
+          "last_sample": 420,
+          "start_frame": 195,
+          "end_frame": 435,
+          "fps": 60.0,
+          "text": "Buddy and Bag Boy were off to venture into the unknown.",
+          "readings": {
+            "Buddy and Bag Boy were off to venture into the unknown.": 8
+          },
+          "evidence": "frames/000210.jpg",
+          "evidence_frame": 210,
+          "box": [
+            300.0,
+            906.0,
+            1617.0,
+            963.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C2-002"
+          ],
+          "csv_row": 33
+        },
+        {
+          "id": "Cinematic_C2-003",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 960,
+          "last_sample": 1170,
+          "start_frame": 945,
+          "end_frame": 1185,
+          "fps": 60.0,
+          "text": "Following signs left for them by the mysterious 'Sign Guy',",
+          "readings": {
+            "Following signs left for them by the mysterious 'Sign Guy',": 8
+          },
+          "evidence": "frames/001080.jpg",
+          "evidence_frame": 1080,
+          "box": [
+            286.0,
+            900.0,
+            1630.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C2-003"
+          ],
+          "csv_row": 34
+        },
+        {
+          "id": "Cinematic_C2-004",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 1200,
+          "last_sample": 1350,
+          "start_frame": 1185,
+          "end_frame": 1365,
+          "fps": 60.0,
+          "text": "they found themselves heading towards the woods.",
+          "readings": {
+            "they found themselves heading towards the woods.": 6
+          },
+          "evidence": "frames/001200.jpg",
+          "evidence_frame": 1200,
+          "box": [
+            363.0,
+            906.0,
+            1552.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C2-004"
+          ],
+          "csv_row": 35
+        },
+        {
+          "id": "Cinematic_C2-005",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 1650,
+          "last_sample": 1830,
+          "start_frame": 1635,
+          "end_frame": 1845,
+          "fps": 60.0,
+          "text": "With so much to discover, it was fascinating!",
+          "readings": {
+            "With so much to discover, it was fascinating!": 7
+          },
+          "evidence": "frames/001650.jpg",
+          "evidence_frame": 1650,
+          "box": [
+            437.0,
+            900.0,
+            1477.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C2-005"
+          ],
+          "csv_row": 36
+        },
+        {
+          "id": "Cinematic_C2-006",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 2310,
+          "last_sample": 2400,
+          "start_frame": 2295,
+          "end_frame": 2415,
+          "fps": 60.0,
+          "text": "As night settled in,",
+          "readings": {
+            "As night settled in,": 4
+          },
+          "evidence": "frames/002310.jpg",
+          "evidence_frame": 2310,
+          "box": [
+            735.0,
+            900.0,
+            1181.0,
+            971.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C2-006"
+          ],
+          "csv_row": 37
+        },
+        {
+          "id": "Cinematic_C2-007",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 2430,
+          "last_sample": 2550,
+          "start_frame": 2415,
+          "end_frame": 2565,
+          "fps": 60.0,
+          "text": "Bag Boy was lost in thought.",
+          "readings": {
+            "Bag Boy was lost in thought.": 5
+          },
+          "evidence": "frames/002520.jpg",
+          "evidence_frame": 2520,
+          "box": [
+            625.0,
+            904.0,
+            1289.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C2-007"
+          ],
+          "csv_row": 38
+        },
+        {
+          "id": "Cinematic_C2-008",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 2700,
+          "last_sample": 2850,
+          "start_frame": 2685,
+          "end_frame": 2865,
+          "fps": 60.0,
+          "text": "'There's a whole world out there we know nothing about?'",
+          "readings": {
+            "'There's a whole world out there we know nothing about?'": 6
+          },
+          "evidence": "frames/002760.jpg",
+          "evidence_frame": 2760,
+          "box": [
+            300.0,
+            906.0,
+            1615.0,
+            963.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C2-008"
+          ],
+          "csv_row": 39
+        },
+        {
+          "id": "Cinematic_C2-010",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 2910,
+          "last_sample": 3000,
+          "start_frame": 2895,
+          "end_frame": 3015,
+          "fps": 60.0,
+          "text": "said Bag Boy.",
+          "readings": {
+            "said Bag Boy.": 3
+          },
+          "evidence": "frames/002940.jpg",
+          "evidence_frame": 2940,
+          "box": [
+            800.0,
+            903.0,
+            1117.0,
+            970.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C2-010",
+            "Cinematic_C2-009"
+          ],
+          "csv_row": 40
+        },
+        {
+          "id": "Cinematic_C2-011",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 3120,
+          "last_sample": 3210,
+          "start_frame": 3105,
+          "end_frame": 3225,
+          "fps": 60.0,
+          "text": "'We'll discover it together!'",
+          "readings": {
+            "'We'll discover it together!'": 4
+          },
+          "evidence": "frames/003120.jpg",
+          "evidence_frame": 3120,
+          "box": [
+            647.0,
+            898.0,
+            1267.0,
+            968.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C2-011"
+          ],
+          "csv_row": 41
+        },
+        {
+          "id": "Cinematic_C2-012",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 3270,
+          "last_sample": 3330,
+          "start_frame": 3255,
+          "end_frame": 3345,
+          "fps": 60.0,
+          "text": "said Buddy,",
+          "readings": {
+            "said Buddy,": 3
+          },
+          "evidence": "frames/003300.jpg",
+          "evidence_frame": 3300,
+          "box": [
+            820.0,
+            908.0,
+            1098.0,
+            969.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C2-012"
+          ],
+          "csv_row": 42
+        },
+        {
+          "id": "Cinematic_C2-013",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 3420,
+          "last_sample": 3570,
+          "start_frame": 3405,
+          "end_frame": 3585,
+          "fps": 60.0,
+          "text": "as they gazed into the stars above.",
+          "readings": {
+            "as they gazed into the stars above.": 6
+          },
+          "evidence": "frames/003540.jpg",
+          "evidence_frame": 3540,
+          "box": [
+            554.0,
+            908.0,
+            1364.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C2-013"
+          ],
+          "csv_row": 43
+        },
+        {
+          "id": "Cinematic_C2-014",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 4020,
+          "last_sample": 4140,
+          "start_frame": 4005,
+          "end_frame": 4155,
+          "fps": 60.0,
+          "text": "When the sun began to rise,",
+          "readings": {
+            "When the sun began to rise,": 5
+          },
+          "evidence": "frames/004110.jpg",
+          "evidence_frame": 4110,
+          "box": [
+            634.0,
+            906.0,
+            1282.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C2-014"
+          ],
+          "csv_row": 44
+        },
+        {
+          "id": "Cinematic_C2-015",
+          "file": "Cinematic_C2.mp4",
+          "first_sample": 4170,
+          "last_sample": 4350,
+          "start_frame": 4155,
+          "end_frame": 4365,
+          "fps": 60.0,
+          "text": "so too did their excitement for a new day.",
+          "readings": {
+            "so too did their excitement for a new day.": 7
+          },
+          "evidence": "frames/004350.jpg",
+          "evidence_frame": 4350,
+          "box": [
+            476.0,
+            898.0,
+            1440.0,
+            970.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C2-015"
+          ],
+          "csv_row": 45
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked.",
+        "merge": {
+          "Cinematic_C2-009": "Cinematic_C2-010"
+        }
+      }
+    },
+    "Cinematic_C3.mp4": {
+      "info": {
+        "file": "Cinematic_C3.mp4",
+        "source_sha256": "d55e95bd53daee31766a57c1bcae029c38c63623cf93be7c4f71c954b7bb9c26",
+        "fps": 60.0,
+        "frames": 5109,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 171,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C3-001",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 90,
+          "last_sample": 150,
+          "start_frame": 75,
+          "end_frame": 165,
+          "fps": 60.0,
+          "text": "After their encounter with Atom,",
+          "readings": {
+            "After their encounter with Atom,": 3
+          },
+          "evidence": "frames/000120.jpg",
+          "evidence_frame": 120,
+          "box": [
+            584.0,
+            904.0,
+            1330.0,
+            965.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C3-001"
+          ],
+          "csv_row": 46
+        },
+        {
+          "id": "Cinematic_C3-002",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 180,
+          "last_sample": 420,
+          "start_frame": 165,
+          "end_frame": 435,
+          "fps": 60.0,
+          "text": "it appeared his pesky army of Windups were everywhere.",
+          "readings": {
+            "it appeared his pesky army of Windups were everywhere.": 9
+          },
+          "evidence": "frames/000240.jpg",
+          "evidence_frame": 240,
+          "box": [
+            301.0,
+            904.0,
+            1613.0,
+            969.0
+          ],
+          "occurrences": 9,
+          "sample_ids": [
+            "Cinematic_C3-002"
+          ],
+          "csv_row": 47
+        },
+        {
+          "id": "Cinematic_C3-003",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 510,
+          "last_sample": 720,
+          "start_frame": 495,
+          "end_frame": 735,
+          "fps": 60.0,
+          "text": "These strange contraptions weren't like our little friends, no.",
+          "readings": {
+            "These strange contraptions weren't like our little friends, no.": 8
+          },
+          "evidence": "frames/000540.jpg",
+          "evidence_frame": 540,
+          "box": [
+            266.0,
+            906.0,
+            1650.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C3-003"
+          ],
+          "csv_row": 48
+        },
+        {
+          "id": "Cinematic_C3-004",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 750,
+          "last_sample": 960,
+          "start_frame": 735,
+          "end_frame": 975,
+          "fps": 60.0,
+          "text": "They were simple machines with no heart.",
+          "readings": {
+            "They were simple machines with no heart.": 8
+          },
+          "evidence": "frames/000960.jpg",
+          "evidence_frame": 960,
+          "box": [
+            473.0,
+            908.0,
+            1440.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C3-004"
+          ],
+          "csv_row": 49
+        },
+        {
+          "id": "Cinematic_C3-005",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 1020,
+          "last_sample": 1200,
+          "start_frame": 1005,
+          "end_frame": 1215,
+          "fps": 60.0,
+          "text": "Thankfully, none of them were a match for Buddy's might!",
+          "readings": {
+            "Thankfully, none of them were a match for Buddy's might!": 7
+          },
+          "evidence": "frames/001050.jpg",
+          "evidence_frame": 1050,
+          "box": [
+            288.0,
+            906.0,
+            1613.0,
+            965.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C3-005"
+          ],
+          "csv_row": 50
+        },
+        {
+          "id": "Cinematic_C3-006",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 1350,
+          "last_sample": 1590,
+          "start_frame": 1335,
+          "end_frame": 1605,
+          "fps": 60.0,
+          "text": "There was something about Atom that didn't sit right with Buddy...",
+          "readings": {
+            "There was something about Atom that didn't sit right with Buddy.": 2,
+            "There was something about Atom that didn't sit right with Buddy..": 1,
+            "There was something about Atom that didn't sit right with Buddy...": 6
+          },
+          "evidence": "frames/001590.jpg",
+          "evidence_frame": 1590,
+          "box": [
+            195.0,
+            906.0,
+            1719.0,
+            971.0
+          ],
+          "occurrences": 9,
+          "sample_ids": [
+            "Cinematic_C3-006"
+          ],
+          "csv_row": 51
+        },
+        {
+          "id": "Cinematic_C3-007",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 1710,
+          "last_sample": 1980,
+          "start_frame": 1695,
+          "end_frame": 1995,
+          "fps": 60.0,
+          "text": "Bit by bit, they were inching their way closer to solving the mystery.",
+          "readings": {
+            "Bit by bit, they were inching their way closer to solving the mystery.": 10
+          },
+          "evidence": "frames/001710.jpg",
+          "evidence_frame": 1710,
+          "box": [
+            186.0,
+            904.0,
+            1728.0,
+            967.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C3-007"
+          ],
+          "csv_row": 52
+        },
+        {
+          "id": "Cinematic_C3-008",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 2040,
+          "last_sample": 2190,
+          "start_frame": 2025,
+          "end_frame": 2205,
+          "fps": 60.0,
+          "text": "What happened the night of the explosion?",
+          "readings": {
+            "What happened the night of the explosion?": 6
+          },
+          "evidence": "frames/002130.jpg",
+          "evidence_frame": 2130,
+          "box": [
+            465.0,
+            906.0,
+            1451.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C3-008"
+          ],
+          "csv_row": 53
+        },
+        {
+          "id": "Cinematic_C3-009",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 2580,
+          "last_sample": 2730,
+          "start_frame": 2565,
+          "end_frame": 2745,
+          "fps": 60.0,
+          "text": "Suddenly, Bag Boy had a terrible feeling.",
+          "readings": {
+            "Suddenly, Bag Boy had a terrible feeling.": 6
+          },
+          "evidence": "frames/002640.jpg",
+          "evidence_frame": 2640,
+          "box": [
+            495.0,
+            906.0,
+            1418.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C3-009"
+          ],
+          "csv_row": 54
+        },
+        {
+          "id": "Cinematic_C3-010",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 2940,
+          "last_sample": 3000,
+          "start_frame": 2925,
+          "end_frame": 3015,
+          "fps": 60.0,
+          "text": "He was being watched!",
+          "readings": {
+            "He was being watched!": 3
+          },
+          "evidence": "frames/002940.jpg",
+          "evidence_frame": 2940,
+          "box": [
+            683.0,
+            900.0,
+            1230.0,
+            971.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C3-010"
+          ],
+          "csv_row": 55
+        },
+        {
+          "id": "Cinematic_C3-011",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3210,
+          "last_sample": 3330,
+          "start_frame": 3195,
+          "end_frame": 3345,
+          "fps": 60.0,
+          "text": "The sound woke Buddy up with a shock!",
+          "readings": {
+            "The sound woke Buddy up with a shock!": 5
+          },
+          "evidence": "frames/003300.jpg",
+          "evidence_frame": 3300,
+          "box": [
+            495.0,
+            908.0,
+            1418.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C3-011"
+          ],
+          "csv_row": 56
+        },
+        {
+          "id": "Cinematic_C3-012",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3420,
+          "last_sample": 3570,
+          "start_frame": 3405,
+          "end_frame": 3585,
+          "fps": 60.0,
+          "text": "Buddy noticed a trail left in the sand.",
+          "readings": {
+            "Buddy noticed a trail left in the sand.": 6
+          },
+          "evidence": "frames/003480.jpg",
+          "evidence_frame": 3480,
+          "box": [
+            530.0,
+            906.0,
+            1384.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C3-012"
+          ],
+          "csv_row": 57
+        },
+        {
+          "id": "Cinematic_C3-013",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3630,
+          "last_sample": 3690,
+          "start_frame": 3615,
+          "end_frame": 3705,
+          "fps": 60.0,
+          "text": "There was a struggle...",
+          "readings": {
+            "There was a struggle...": 3
+          },
+          "evidence": "frames/003690.jpg",
+          "evidence_frame": 3690,
+          "box": [
+            692.0,
+            903.0,
+            1221.0,
+            968.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C3-013"
+          ],
+          "csv_row": 58
+        },
+        {
+          "id": "Cinematic_C3-014",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3720,
+          "last_sample": 3810,
+          "start_frame": 3705,
+          "end_frame": 3825,
+          "fps": 60.0,
+          "text": "'Bag Boy, can you hear me?'",
+          "readings": {
+            "'Bag Boy, can you hear me?'": 4
+          },
+          "evidence": "frames/003720.jpg",
+          "evidence_frame": 3720,
+          "box": [
+            642.0,
+            904.0,
+            1278.0,
+            968.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C3-014"
+          ],
+          "csv_row": 59
+        },
+        {
+          "id": "Cinematic_C3-015",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3840,
+          "last_sample": 3870,
+          "start_frame": 3825,
+          "end_frame": 3885,
+          "fps": 60.0,
+          "text": "he shouted.",
+          "readings": {
+            "he shouted.": 2
+          },
+          "evidence": "frames/003840.jpg",
+          "evidence_frame": 3840,
+          "box": [
+            817.0,
+            904.0,
+            1096.0,
+            963.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C3-015"
+          ],
+          "csv_row": 60
+        },
+        {
+          "id": "Cinematic_C3-016",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3930,
+          "last_sample": 3930,
+          "start_frame": 3915,
+          "end_frame": 3945,
+          "fps": 60.0,
+          "text": "Nothing...",
+          "readings": {
+            "Nothing...": 1
+          },
+          "evidence": "frames/003930.jpg",
+          "evidence_frame": 3930,
+          "box": [
+            839.0,
+            903.0,
+            1074.0,
+            970.0
+          ],
+          "occurrences": 1,
+          "sample_ids": [
+            "Cinematic_C3-016"
+          ],
+          "csv_row": 61
+        },
+        {
+          "id": "Cinematic_C3-017",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 3990,
+          "last_sample": 4170,
+          "start_frame": 3975,
+          "end_frame": 4185,
+          "fps": 60.0,
+          "text": "Thinking quickly, he tried calling Bag Boy.",
+          "readings": {
+            "Thinking quickly, he tried calling Bag Boy.": 7
+          },
+          "evidence": "frames/004080.jpg",
+          "evidence_frame": 4080,
+          "box": [
+            480.0,
+            904.0,
+            1434.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C3-017"
+          ],
+          "csv_row": 62
+        },
+        {
+          "id": "Cinematic_C3-018",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 4200,
+          "last_sample": 4350,
+          "start_frame": 4185,
+          "end_frame": 4365,
+          "fps": 60.0,
+          "text": "The signal was weak, but it was something!",
+          "readings": {
+            "The signal was weak, but it was something!": 6
+          },
+          "evidence": "frames/004290.jpg",
+          "evidence_frame": 4290,
+          "box": [
+            460.0,
+            908.0,
+            1460.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C3-018"
+          ],
+          "csv_row": 63
+        },
+        {
+          "id": "Cinematic_C3-019",
+          "file": "Cinematic_C3.mp4",
+          "first_sample": 4740,
+          "last_sample": 4830,
+          "start_frame": 4725,
+          "end_frame": 4845,
+          "fps": 60.0,
+          "text": "Who could have done this?",
+          "readings": {
+            "Who could have done this?": 4
+          },
+          "evidence": "frames/004770.jpg",
+          "evidence_frame": 4770,
+          "box": [
+            646.0,
+            904.0,
+            1271.0,
+            963.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C3-019"
+          ],
+          "csv_row": 64
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked."
+      }
+    },
+    "Cinematic_C4.mp4": {
+      "info": {
+        "file": "Cinematic_C4.mp4",
+        "source_sha256": "bf05ef18745195deb8a74011508002742c2ef07392863dc96f02976daf380914",
+        "fps": 60.0,
+        "frames": 3844,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 129,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C4-001",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 30,
+          "last_sample": 120,
+          "start_frame": 15,
+          "end_frame": 135,
+          "fps": 60.0,
+          "text": "After leaving The Kingdom,",
+          "readings": {
+            "After leaving The Kingdom,": 4
+          },
+          "evidence": "frames/000090.jpg",
+          "evidence_frame": 90,
+          "box": [
+            647.0,
+            908.0,
+            1271.0,
+            967.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C4-001"
+          ],
+          "csv_row": 65
+        },
+        {
+          "id": "Cinematic_C4-002",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 150,
+          "last_sample": 330,
+          "start_frame": 135,
+          "end_frame": 345,
+          "fps": 60.0,
+          "text": "Flick was grateful to realise what he truly had.",
+          "readings": {
+            "Flick was grateful to realise what he truly had.": 7
+          },
+          "evidence": "frames/000210.jpg",
+          "evidence_frame": 210,
+          "box": [
+            422.0,
+            902.0,
+            1488.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C4-002"
+          ],
+          "csv_row": 66
+        },
+        {
+          "id": "Cinematic_C4-003",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 570,
+          "last_sample": 720,
+          "start_frame": 555,
+          "end_frame": 735,
+          "fps": 60.0,
+          "text": "There were still many questions about who he is,",
+          "readings": {
+            "There were still many questions about who he is,": 6
+          },
+          "evidence": "frames/000720.jpg",
+          "evidence_frame": 720,
+          "box": [
+            396.0,
+            906.0,
+            1522.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C4-003"
+          ],
+          "csv_row": 67
+        },
+        {
+          "id": "Cinematic_C4-004",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 750,
+          "last_sample": 840,
+          "start_frame": 735,
+          "end_frame": 855,
+          "fps": 60.0,
+          "text": "and what he's capable of.",
+          "readings": {
+            "and what he's capable of.": 4
+          },
+          "evidence": "frames/000840.jpg",
+          "evidence_frame": 840,
+          "box": [
+            664.0,
+            908.0,
+            1252.0,
+            961.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C4-004"
+          ],
+          "csv_row": 68
+        },
+        {
+          "id": "Cinematic_C4-005",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 990,
+          "last_sample": 1110,
+          "start_frame": 975,
+          "end_frame": 1125,
+          "fps": 60.0,
+          "text": "But all of those thoughts passed",
+          "readings": {
+            "But all of those thoughts passed": 5
+          },
+          "evidence": "frames/001050.jpg",
+          "evidence_frame": 1050,
+          "box": [
+            580.0,
+            904.0,
+            1336.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C4-005"
+          ],
+          "csv_row": 69
+        },
+        {
+          "id": "Cinematic_C4-006",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 1140,
+          "last_sample": 1260,
+          "start_frame": 1125,
+          "end_frame": 1275,
+          "fps": 60.0,
+          "text": "as dinner time presented itself.",
+          "readings": {
+            "as dinner time presented itself.": 5
+          },
+          "evidence": "frames/001170.jpg",
+          "evidence_frame": 1170,
+          "box": [
+            593.0,
+            902.0,
+            1319.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C4-006"
+          ],
+          "csv_row": 70
+        },
+        {
+          "id": "Cinematic_C4-007",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 1380,
+          "last_sample": 1470,
+          "start_frame": 1365,
+          "end_frame": 1485,
+          "fps": 60.0,
+          "text": "To avoid repeating the past,",
+          "readings": {
+            "To avoid repeating the past,": 4
+          },
+          "evidence": "frames/001380.jpg",
+          "evidence_frame": 1380,
+          "box": [
+            634.0,
+            906.0,
+            1282.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C4-007"
+          ],
+          "csv_row": 71
+        },
+        {
+          "id": "Cinematic_C4-008",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 1500,
+          "last_sample": 1680,
+          "start_frame": 1485,
+          "end_frame": 1695,
+          "fps": 60.0,
+          "text": "it was time for Bag Boy to learn some new moves.",
+          "readings": {
+            "it was time for Bag Boy to learn some new moves.": 6,
+            "itwas.time for Bag Bo to.learm some new moves.": 1
+          },
+          "evidence": "frames/001620.jpg",
+          "evidence_frame": 1620,
+          "box": [
+            376.0,
+            904.0,
+            1537.0,
+            965.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C4-008"
+          ],
+          "csv_row": 72
+        },
+        {
+          "id": "Cinematic_C4-009",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 1740,
+          "last_sample": 1830,
+          "start_frame": 1725,
+          "end_frame": 1845,
+          "fps": 60.0,
+          "text": "Buddy taught him all that he knew,",
+          "readings": {
+            "Buddy taught him all that he knew,": 4
+          },
+          "evidence": "frames/001740.jpg",
+          "evidence_frame": 1740,
+          "box": [
+            562.0,
+            906.0,
+            1356.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C4-009"
+          ],
+          "csv_row": 73
+        },
+        {
+          "id": "Cinematic_C4-010",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 1860,
+          "last_sample": 1980,
+          "start_frame": 1845,
+          "end_frame": 1995,
+          "fps": 60.0,
+          "text": "from jumps to dives.",
+          "readings": {
+            "from jumps to dives.": 5
+          },
+          "evidence": "frames/001860.jpg",
+          "evidence_frame": 1860,
+          "box": [
+            714.0,
+            904.0,
+            1198.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C4-010"
+          ],
+          "csv_row": 74
+        },
+        {
+          "id": "Cinematic_C4-011",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 2040,
+          "last_sample": 2160,
+          "start_frame": 2025,
+          "end_frame": 2175,
+          "fps": 60.0,
+          "text": "It took some practice, but day by day",
+          "readings": {
+            "It took some practice, but day by day": 5
+          },
+          "evidence": "frames/002070.jpg",
+          "evidence_frame": 2070,
+          "box": [
+            532.0,
+            906.0,
+            1384.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C4-011"
+          ],
+          "csv_row": 75
+        },
+        {
+          "id": "Cinematic_C4-012",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 2190,
+          "last_sample": 2400,
+          "start_frame": 2175,
+          "end_frame": 2415,
+          "fps": 60.0,
+          "text": "Bag Boy was becoming more confident in his abilities.",
+          "readings": {
+            "Bag Boy was becoming more confident in his abilities.": 8
+          },
+          "evidence": "frames/002370.jpg",
+          "evidence_frame": 2370,
+          "box": [
+            333.0,
+            904.0,
+            1581.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C4-012"
+          ],
+          "csv_row": 76
+        },
+        {
+          "id": "Cinematic_C4-013",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 2460,
+          "last_sample": 2580,
+          "start_frame": 2445,
+          "end_frame": 2595,
+          "fps": 60.0,
+          "text": "Though, it still had its challenges.",
+          "readings": {
+            "Though, it still had its challenges.": 5
+          },
+          "evidence": "frames/002520.jpg",
+          "evidence_frame": 2520,
+          "box": [
+            566.0,
+            904.0,
+            1351.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C4-013"
+          ],
+          "csv_row": 77
+        },
+        {
+          "id": "Cinematic_C4-014",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 2610,
+          "last_sample": 2670,
+          "start_frame": 2595,
+          "end_frame": 2685,
+          "fps": 60.0,
+          "text": "'You'll get there!'",
+          "readings": {
+            "'You'll get there!'": 3
+          },
+          "evidence": "frames/002640.jpg",
+          "evidence_frame": 2640,
+          "box": [
+            763.0,
+            902.0,
+            1155.0,
+            969.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C4-014"
+          ],
+          "csv_row": 78
+        },
+        {
+          "id": "Cinematic_C4-015",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 2700,
+          "last_sample": 2760,
+          "start_frame": 2685,
+          "end_frame": 2775,
+          "fps": 60.0,
+          "text": "said Buddy.",
+          "readings": {
+            "said Buddy.": 3
+          },
+          "evidence": "frames/002730.jpg",
+          "evidence_frame": 2730,
+          "box": [
+            815.0,
+            897.0,
+            1098.0,
+            972.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C4-015"
+          ],
+          "csv_row": 79
+        },
+        {
+          "id": "Cinematic_C4-016",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 2880,
+          "last_sample": 3060,
+          "start_frame": 2865,
+          "end_frame": 3075,
+          "fps": 60.0,
+          "text": "An unexpected cold breeze made its way closer",
+          "readings": {
+            "An unexpected cold breeze made its way closer": 7
+          },
+          "evidence": "frames/002940.jpg",
+          "evidence_frame": 2940,
+          "box": [
+            406.0,
+            904.0,
+            1511.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C4-016"
+          ],
+          "csv_row": 80
+        },
+        {
+          "id": "Cinematic_C4-017",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 3090,
+          "last_sample": 3300,
+          "start_frame": 3075,
+          "end_frame": 3315,
+          "fps": 60.0,
+          "text": "as our little friends came across the next village.",
+          "readings": {
+            "as our little friends came across the next village.": 7
+          },
+          "evidence": "frames/003270.jpg",
+          "evidence_frame": 3270,
+          "box": [
+            396.0,
+            906.0,
+            1522.0,
+            963.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C4-017",
+            "Cinematic_C4-018"
+          ],
+          "csv_row": 81
+        },
+        {
+          "id": "Cinematic_C4-019",
+          "file": "Cinematic_C4.mp4",
+          "first_sample": 3330,
+          "last_sample": 3570,
+          "start_frame": 3315,
+          "end_frame": 3585,
+          "fps": 60.0,
+          "text": "A strange structure that none of them had ever seen before.",
+          "readings": {
+            "A strange structure that none of them had ever seen before.": 9
+          },
+          "evidence": "frames/003480.jpg",
+          "evidence_frame": 3480,
+          "box": [
+            264.0,
+            904.0,
+            1648.0,
+            965.0
+          ],
+          "occurrences": 9,
+          "sample_ids": [
+            "Cinematic_C4-019"
+          ],
+          "csv_row": 82
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked.",
+        "merge": {
+          "Cinematic_C4-018": "Cinematic_C4-017"
+        }
+      }
+    },
+    "Cinematic_C5.mp4": {
+      "info": {
+        "file": "Cinematic_C5.mp4",
+        "source_sha256": "90f6223faa8e60a3396e3a2e1355f7d3e71b5d79ea4ca0c8e1a7062651d06762",
+        "fps": 60.0,
+        "frames": 6716,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 224,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C5-001",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 60,
+          "last_sample": 150,
+          "start_frame": 45,
+          "end_frame": 165,
+          "fps": 60.0,
+          "text": "Making their way north,",
+          "readings": {
+            "Making their way north,": 4
+          },
+          "evidence": "frames/000120.jpg",
+          "evidence_frame": 120,
+          "box": [
+            670.0,
+            902.0,
+            1237.0,
+            973.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C5-001"
+          ],
+          "csv_row": 83
+        },
+        {
+          "id": "Cinematic_C5-002",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 180,
+          "last_sample": 300,
+          "start_frame": 165,
+          "end_frame": 315,
+          "fps": 60.0,
+          "text": "Buddy and Bag Boy were finally out of the cold,",
+          "readings": {
+            "Buddy and Bag Boy were finally out of the cold,": 5
+          },
+          "evidence": "frames/000270.jpg",
+          "evidence_frame": 270,
+          "box": [
+            417.0,
+            906.0,
+            1501.0,
+            971.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C5-002"
+          ],
+          "csv_row": 84
+        },
+        {
+          "id": "Cinematic_C5-003",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 330,
+          "last_sample": 600,
+          "start_frame": 315,
+          "end_frame": 615,
+          "fps": 60.0,
+          "text": "stepping into a colourful, beautiful meadow full of flowers.",
+          "readings": {
+            "stepping into a colourful, beautiful meadow full of flowers.": 10
+          },
+          "evidence": "frames/000360.jpg",
+          "evidence_frame": 360,
+          "box": [
+            279.0,
+            902.0,
+            1637.0,
+            969.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C5-003"
+          ],
+          "csv_row": 85
+        },
+        {
+          "id": "Cinematic_C5-004",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 690,
+          "last_sample": 900,
+          "start_frame": 675,
+          "end_frame": 915,
+          "fps": 60.0,
+          "text": "As they admired the scenery, Bag Boy noticed something.",
+          "readings": {
+            "As they admired the scenery, Bag Boy noticed something.": 8
+          },
+          "evidence": "frames/000780.jpg",
+          "evidence_frame": 780,
+          "box": [
+            296.0,
+            904.0,
+            1619.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C5-004"
+          ],
+          "csv_row": 86
+        },
+        {
+          "id": "Cinematic_C5-005",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 990,
+          "last_sample": 1110,
+          "start_frame": 975,
+          "end_frame": 1125,
+          "fps": 60.0,
+          "text": "'It's that guy from before.'",
+          "readings": {
+            "It's that guy from before.'": 1,
+            "'It's that guy from before.'": 4
+          },
+          "evidence": "frames/001110.jpg",
+          "evidence_frame": 1110,
+          "box": [
+            659.0,
+            902.0,
+            1258.0,
+            967.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C5-005"
+          ],
+          "csv_row": 87
+        },
+        {
+          "id": "Cinematic_C5-006",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 1170,
+          "last_sample": 1230,
+          "start_frame": 1155,
+          "end_frame": 1245,
+          "fps": 60.0,
+          "text": "'Hey! Wait up.'",
+          "readings": {
+            "'Hey! Wait up.'": 3
+          },
+          "evidence": "frames/001200.jpg",
+          "evidence_frame": 1200,
+          "box": [
+            785.0,
+            897.0,
+            1126.0,
+            976.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C5-006"
+          ],
+          "csv_row": 88
+        },
+        {
+          "id": "Cinematic_C5-007",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 1260,
+          "last_sample": 1320,
+          "start_frame": 1245,
+          "end_frame": 1335,
+          "fps": 60.0,
+          "text": "said Bag Boy.",
+          "readings": {
+            "said Bag Boy.": 3
+          },
+          "evidence": "frames/001260.jpg",
+          "evidence_frame": 1260,
+          "box": [
+            792.0,
+            899.0,
+            1120.0,
+            972.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C5-007"
+          ],
+          "csv_row": 40
+        },
+        {
+          "id": "Cinematic_C5-008",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 1350,
+          "last_sample": 1560,
+          "start_frame": 1335,
+          "end_frame": 1575,
+          "fps": 60.0,
+          "text": "They chased down the mystery man, following him into a pipe.",
+          "readings": {
+            "They chased down the mystery man, following him into a pipe.": 8
+          },
+          "evidence": "frames/001530.jpg",
+          "evidence_frame": 1530,
+          "box": [
+            242.0,
+            908.0,
+            1673.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C5-008"
+          ],
+          "csv_row": 89
+        },
+        {
+          "id": "Cinematic_C5-009",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 1860,
+          "last_sample": 2010,
+          "start_frame": 1845,
+          "end_frame": 2025,
+          "fps": 60.0,
+          "text": "'It's nice to finally meet you up close.'",
+          "readings": {
+            "'It's nice to finally meet you up close.'": 6
+          },
+          "evidence": "frames/001950.jpg",
+          "evidence_frame": 1950,
+          "box": [
+            523.0,
+            900.0,
+            1390.0,
+            969.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C5-009"
+          ],
+          "csv_row": 90
+        },
+        {
+          "id": "Cinematic_C5-010",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 2070,
+          "last_sample": 2160,
+          "start_frame": 2055,
+          "end_frame": 2175,
+          "fps": 60.0,
+          "text": "'I'm the Sign Guy,'",
+          "readings": {
+            "'I'm the Sign Guy'": 4
+          },
+          "evidence": "frames/002160.jpg",
+          "evidence_frame": 2160,
+          "box": [
+            748.0,
+            895.0,
+            1167.0,
+            970.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C5-010"
+          ],
+          "csv_row": 91
+        },
+        {
+          "id": "Cinematic_C5-011",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 2190,
+          "last_sample": 2400,
+          "start_frame": 2175,
+          "end_frame": 2415,
+          "fps": 60.0,
+          "text": "'otherwise known as, Captain Circuit!'",
+          "readings": {
+            "'otherwise known as, Captain Circuit!'": 8
+          },
+          "evidence": "frames/002340.jpg",
+          "evidence_frame": 2340,
+          "box": [
+            523.0,
+            900.0,
+            1395.0,
+            967.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C5-011"
+          ],
+          "csv_row": 92
+        },
+        {
+          "id": "Cinematic_C5-012",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 2520,
+          "last_sample": 2610,
+          "start_frame": 2505,
+          "end_frame": 2625,
+          "fps": 60.0,
+          "text": "he said with pride.",
+          "readings": {
+            "he said with pride": 1,
+            "he said with pride.": 3
+          },
+          "evidence": "frames/002550.jpg",
+          "evidence_frame": 2550,
+          "box": [
+            738.0,
+            897.0,
+            1172.0,
+            970.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C5-012"
+          ],
+          "csv_row": 93
+        },
+        {
+          "id": "Cinematic_C5-013",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 2850,
+          "last_sample": 2880,
+          "start_frame": 2835,
+          "end_frame": 2895,
+          "fps": 60.0,
+          "text": "'Let me explain...'",
+          "readings": {
+            "'Let me explain..": 1,
+            "'Let me explain": 1
+          },
+          "evidence": "frames/002880.jpg",
+          "evidence_frame": 2880,
+          "box": [
+            763.0,
+            906.0,
+            1113.0,
+            965.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C5-013"
+          ],
+          "csv_row": 94
+        },
+        {
+          "id": "Cinematic_C5-014",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 2940,
+          "last_sample": 3150,
+          "start_frame": 2925,
+          "end_frame": 3165,
+          "fps": 60.0,
+          "text": "'This all started the night of the explosion.'",
+          "readings": {
+            "'This all started the night of the explosion.'": 5,
+            "'This all started the night of the explosion.": 3
+          },
+          "evidence": "frames/003060.jpg",
+          "evidence_frame": 3060,
+          "box": [
+            463.0,
+            902.0,
+            1446.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C5-014"
+          ],
+          "csv_row": 95
+        },
+        {
+          "id": "Cinematic_C5-015",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 3180,
+          "last_sample": 3390,
+          "start_frame": 3165,
+          "end_frame": 3405,
+          "fps": 60.0,
+          "text": "'I was out on an expedition looking for useful goodies,'",
+          "readings": {
+            "'I was out on an expedition looking for useful goodies,'": 3,
+            "'I was out on an expedition looking for useful goodies,": 5
+          },
+          "evidence": "frames/003210.jpg",
+          "evidence_frame": 3210,
+          "box": [
+            329.0,
+            906.0,
+            1583.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C5-015"
+          ],
+          "csv_row": 96
+        },
+        {
+          "id": "Cinematic_C5-016",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 3420,
+          "last_sample": 3480,
+          "start_frame": 3405,
+          "end_frame": 3495,
+          "fps": 60.0,
+          "text": "'when suddenly...'",
+          "readings": {
+            "'when suddenly..'": 1,
+            "'when suddenly...": 1,
+            "'when suddenly...'": 1
+          },
+          "evidence": "frames/003450.jpg",
+          "evidence_frame": 3450,
+          "box": [
+            753.0,
+            903.0,
+            1157.0,
+            968.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C5-016"
+          ],
+          "csv_row": 97
+        },
+        {
+          "id": "Cinematic_C5-017",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 3570,
+          "last_sample": 3690,
+          "start_frame": 3555,
+          "end_frame": 3705,
+          "fps": 60.0,
+          "text": "'the explosion caught my eye.'",
+          "readings": {
+            "'the explosion caught my eye.'": 4,
+            "'the explosion caught my eye.": 1
+          },
+          "evidence": "frames/003630.jpg",
+          "evidence_frame": 3630,
+          "box": [
+            610.0,
+            904.0,
+            1301.0,
+            967.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C5-017"
+          ],
+          "csv_row": 98
+        },
+        {
+          "id": "Cinematic_C5-018",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 3780,
+          "last_sample": 3870,
+          "start_frame": 3765,
+          "end_frame": 3885,
+          "fps": 60.0,
+          "text": "'I saw something flee the scene,'",
+          "readings": {
+            "'I saw something flee the scene,'": 4
+          },
+          "evidence": "frames/003780.jpg",
+          "evidence_frame": 3780,
+          "box": [
+            580.0,
+            902.0,
+            1328.0,
+            971.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C5-018"
+          ],
+          "csv_row": 99
+        },
+        {
+          "id": "Cinematic_C5-019",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 3930,
+          "last_sample": 4020,
+          "start_frame": 3915,
+          "end_frame": 4035,
+          "fps": 60.0,
+          "text": "'justice had to be served,'",
+          "readings": {
+            "'justice had to be served,'": 4
+          },
+          "evidence": "frames/003960.jpg",
+          "evidence_frame": 3960,
+          "box": [
+            664.0,
+            904.0,
+            1250.0,
+            969.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C5-019"
+          ],
+          "csv_row": 100
+        },
+        {
+          "id": "Cinematic_C5-020",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 4050,
+          "last_sample": 4110,
+          "start_frame": 4035,
+          "end_frame": 4125,
+          "fps": 60.0,
+          "text": "'so I rushed to follow it!'",
+          "readings": {
+            "'so I rushed to follow it!'": 3
+          },
+          "evidence": "frames/004110.jpg",
+          "evidence_frame": 4110,
+          "box": [
+            683.0,
+            908.0,
+            1235.0,
+            959.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C5-020"
+          ],
+          "csv_row": 101
+        },
+        {
+          "id": "Cinematic_C5-021",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 4170,
+          "last_sample": 4290,
+          "start_frame": 4155,
+          "end_frame": 4305,
+          "fps": 60.0,
+          "text": "'I thought I could catch it if I were quick,'",
+          "readings": {
+            "'I thought I could catch it if I were quick,": 2,
+            "'I thought I could catch it if I were quick,'": 3
+          },
+          "evidence": "frames/004290.jpg",
+          "evidence_frame": 4290,
+          "box": [
+            489.0,
+            906.0,
+            1423.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C5-021"
+          ],
+          "csv_row": 102
+        },
+        {
+          "id": "Cinematic_C5-022",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 4320,
+          "last_sample": 4470,
+          "start_frame": 4305,
+          "end_frame": 4485,
+          "fps": 60.0,
+          "text": "'but got lost near the Garden Village.'",
+          "readings": {
+            "'but got lost near the Garden Village.'": 6
+          },
+          "evidence": "frames/004350.jpg",
+          "evidence_frame": 4350,
+          "box": [
+            532.0,
+            904.0,
+            1386.0,
+            969.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C5-022"
+          ],
+          "csv_row": 103
+        },
+        {
+          "id": "Cinematic_C5-023",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 4500,
+          "last_sample": 4680,
+          "start_frame": 4485,
+          "end_frame": 4695,
+          "fps": 60.0,
+          "text": "'That's when I heard you two talking about an adventure.'",
+          "readings": {
+            "'That's when I heard you two talking about an adventure.": 6,
+            "'That's when I heard you two talking about an adventure.'": 1
+          },
+          "evidence": "frames/004590.jpg",
+          "evidence_frame": 4590,
+          "box": [
+            309.0,
+            906.0,
+            1606.0,
+            963.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C5-023"
+          ],
+          "csv_row": 104
+        },
+        {
+          "id": "Cinematic_C5-024",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 4740,
+          "last_sample": 5010,
+          "start_frame": 4725,
+          "end_frame": 5025,
+          "fps": 60.0,
+          "text": "'Yes! What better way to solve the mystery than an adventure!'",
+          "readings": {
+            "'Yes! What better way to solve the mystery than an adventure!'": 9,
+            "'Yes! What better way to solve the mystery than an-adventure!'": 1
+          },
+          "evidence": "frames/004770.jpg",
+          "evidence_frame": 4770,
+          "box": [
+            246.0,
+            906.0,
+            1674.0,
+            965.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C5-024"
+          ],
+          "csv_row": 105
+        },
+        {
+          "id": "Cinematic_C5-025",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 5040,
+          "last_sample": 5160,
+          "start_frame": 5025,
+          "end_frame": 5175,
+          "fps": 60.0,
+          "text": "'The next morning, I set up the signs,'",
+          "readings": {
+            "'The next morning, I set up the signs,'": 4,
+            "'The next morning, I set up the signs,": 1
+          },
+          "evidence": "frames/005100.jpg",
+          "evidence_frame": 5100,
+          "box": [
+            530.0,
+            904.0,
+            1390.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C5-025"
+          ],
+          "csv_row": 106
+        },
+        {
+          "id": "Cinematic_C5-026",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 5190,
+          "last_sample": 5250,
+          "start_frame": 5175,
+          "end_frame": 5265,
+          "fps": 60.0,
+          "text": "'guided you both,'",
+          "readings": {
+            "'guided you both,'": 2,
+            "'guided you both;": 1
+          },
+          "evidence": "frames/005190.jpg",
+          "evidence_frame": 5190,
+          "box": [
+            761.0,
+            904.0,
+            1161.0,
+            971.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C5-026"
+          ],
+          "csv_row": 107
+        },
+        {
+          "id": "Cinematic_C5-027",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 5280,
+          "last_sample": 5430,
+          "start_frame": 5265,
+          "end_frame": 5445,
+          "fps": 60.0,
+          "text": "'gave you cool costumes to enjoy,'",
+          "readings": {
+            "'gave you cool costumes to enjoy,'": 5,
+            "'gave you cool costumes to enjoy.'": 1
+          },
+          "evidence": "frames/005340.jpg",
+          "evidence_frame": 5340,
+          "box": [
+            571.0,
+            908.0,
+            1349.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C5-027"
+          ],
+          "csv_row": 108
+        },
+        {
+          "id": "Cinematic_C5-028",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 5460,
+          "last_sample": 5550,
+          "start_frame": 5445,
+          "end_frame": 5565,
+          "fps": 60.0,
+          "text": "'and led you right to my hideout.'",
+          "readings": {
+            "'and led you right to my hideout.'": 4
+          },
+          "evidence": "frames/005460.jpg",
+          "evidence_frame": 5460,
+          "box": [
+            582.0,
+            906.0,
+            1334.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C5-028"
+          ],
+          "csv_row": 109
+        },
+        {
+          "id": "Cinematic_C5-029",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 5610,
+          "last_sample": 5760,
+          "start_frame": 5595,
+          "end_frame": 5775,
+          "fps": 60.0,
+          "text": "'And uh, that's about everything...'",
+          "readings": {
+            "'And uh, that's about everything...\"": 4,
+            "'And uh, that's about everything...": 1,
+            "'And uh, that's about everything..\"": 1
+          },
+          "evidence": "frames/005670.jpg",
+          "evidence_frame": 5670,
+          "box": [
+            569.0,
+            904.0,
+            1349.0,
+            969.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C5-029"
+          ],
+          "csv_row": 110
+        },
+        {
+          "id": "Cinematic_C5-030",
+          "file": "Cinematic_C5.mp4",
+          "first_sample": 5970,
+          "last_sample": 6180,
+          "start_frame": 5955,
+          "end_frame": 6195,
+          "fps": 60.0,
+          "text": "'Speaking of cool costumes, you guys should try this!'",
+          "readings": {
+            "'Speaking of cool costumes, you guys should try this!'": 8
+          },
+          "evidence": "frames/005970.jpg",
+          "evidence_frame": 5970,
+          "box": [
+            346.0,
+            906.0,
+            1580.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C5-030"
+          ],
+          "csv_row": 111
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked.",
+        "edits": {
+          "Cinematic_C5-010": "'I'm the Sign Guy,'",
+          "Cinematic_C5-013": "'Let me explain...'",
+          "Cinematic_C5-015": "'I was out on an expedition looking for useful goodies,'",
+          "Cinematic_C5-016": "'when suddenly...'",
+          "Cinematic_C5-023": "'That's when I heard you two talking about an adventure.'",
+          "Cinematic_C5-029": "'And uh, that's about everything...'"
+        }
+      }
+    },
+    "Cinematic_C6A.mp4": {
+      "info": {
+        "file": "Cinematic_C6A.mp4",
+        "source_sha256": "22846022e38832cc484dd8993d3055dfad500ac41e636e56cc6c2c6450ef3457",
+        "fps": 60.0,
+        "frames": 8982,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 300,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C6A-001",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 60,
+          "last_sample": 180,
+          "start_frame": 45,
+          "end_frame": 195,
+          "fps": 60.0,
+          "text": "With Atom and Circuit on their side,",
+          "readings": {
+            "With Atom and Circuit on their side,": 5
+          },
+          "evidence": "frames/000090.jpg",
+          "evidence_frame": 90,
+          "box": [
+            547.0,
+            904.0,
+            1371.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-001"
+          ],
+          "csv_row": 112
+        },
+        {
+          "id": "Cinematic_C6A-002",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 210,
+          "last_sample": 420,
+          "start_frame": 195,
+          "end_frame": 435,
+          "fps": 60.0,
+          "text": "it was time to team up and head to where it all started—",
+          "readings": {
+            "it was time to team up and head to where it all started—": 6,
+            "it was time to team up and head to where it all started-": 2
+          },
+          "evidence": "frames/000270.jpg",
+          "evidence_frame": 270,
+          "box": [
+            311.0,
+            902.0,
+            1602.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C6A-002"
+          ],
+          "csv_row": 113
+        },
+        {
+          "id": "Cinematic_C6A-003",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 450,
+          "last_sample": 570,
+          "start_frame": 435,
+          "end_frame": 585,
+          "fps": 60.0,
+          "text": "the source of the explosion.",
+          "readings": {
+            "the source of the explosion.": 5
+          },
+          "evidence": "frames/000510.jpg",
+          "evidence_frame": 510,
+          "box": [
+            631.0,
+            902.0,
+            1282.0,
+            963.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-003"
+          ],
+          "csv_row": 114
+        },
+        {
+          "id": "Cinematic_C6A-004",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 630,
+          "last_sample": 720,
+          "start_frame": 615,
+          "end_frame": 735,
+          "fps": 60.0,
+          "text": "But first, they needed to suit up!",
+          "readings": {
+            "But first, they needed to suit up!": 4
+          },
+          "evidence": "frames/000630.jpg",
+          "evidence_frame": 630,
+          "box": [
+            582.0,
+            900.0,
+            1332.0,
+            969.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6A-004"
+          ],
+          "csv_row": 115
+        },
+        {
+          "id": "Cinematic_C6A-005",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 2190,
+          "last_sample": 2400,
+          "start_frame": 2175,
+          "end_frame": 2415,
+          "fps": 60.0,
+          "text": "'Guys... there's something you should know about that night.'",
+          "readings": {
+            "'Guys... there's something you should know about that night.'": 7,
+            "'Guys.…. there's something you should know about that night.'": 1
+          },
+          "evidence": "frames/002190.jpg",
+          "evidence_frame": 2190,
+          "box": [
+            260.0,
+            908.0,
+            1654.0,
+            967.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C6A-005"
+          ],
+          "csv_row": 116
+        },
+        {
+          "id": "Cinematic_C6A-006",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 2460,
+          "last_sample": 2580,
+          "start_frame": 2445,
+          "end_frame": 2595,
+          "fps": 60.0,
+          "text": "'The factory that makes those village gates'",
+          "readings": {
+            "'The factory that makes those village gates'": 5
+          },
+          "evidence": "frames/002460.jpg",
+          "evidence_frame": 2460,
+          "box": [
+            452.0,
+            902.0,
+            1466.0,
+            967.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-006"
+          ],
+          "csv_row": 117
+        },
+        {
+          "id": "Cinematic_C6A-007",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 2610,
+          "last_sample": 2730,
+          "start_frame": 2595,
+          "end_frame": 2745,
+          "fps": 60.0,
+          "text": "'asked me to create a machine.'",
+          "readings": {
+            "'asked me to create a machine.'": 5
+          },
+          "evidence": "frames/002700.jpg",
+          "evidence_frame": 2700,
+          "box": [
+            592.0,
+            904.0,
+            1325.0,
+            961.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-007"
+          ],
+          "csv_row": 118
+        },
+        {
+          "id": "Cinematic_C6A-008",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 2760,
+          "last_sample": 2880,
+          "start_frame": 2745,
+          "end_frame": 2895,
+          "fps": 60.0,
+          "text": "'Something that could speed up production.'",
+          "readings": {
+            "'Something that could speed up production.'": 4,
+            "'Something that could speed up production.": 1
+          },
+          "evidence": "frames/002790.jpg",
+          "evidence_frame": 2790,
+          "box": [
+            452.0,
+            906.0,
+            1466.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-008"
+          ],
+          "csv_row": 119
+        },
+        {
+          "id": "Cinematic_C6A-009",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 3000,
+          "last_sample": 3120,
+          "start_frame": 2985,
+          "end_frame": 3135,
+          "fps": 60.0,
+          "text": "'I hadn't quite worked out the kinks...'",
+          "readings": {
+            "'I hadn't quite worked out the kinks...'": 3,
+            "'I hadn't quite worked out the kinks..'": 2
+          },
+          "evidence": "frames/003060.jpg",
+          "evidence_frame": 3060,
+          "box": [
+            527.0,
+            904.0,
+            1386.0,
+            963.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-009"
+          ],
+          "csv_row": 120
+        },
+        {
+          "id": "Cinematic_C6A-010",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 3150,
+          "last_sample": 3270,
+          "start_frame": 3135,
+          "end_frame": 3285,
+          "fps": 60.0,
+          "text": "'but I had a prototype ready to show.'",
+          "readings": {
+            "'but I had a prototype ready to show.'": 5
+          },
+          "evidence": "frames/003210.jpg",
+          "evidence_frame": 3210,
+          "box": [
+            528.0,
+            902.0,
+            1382.0,
+            967.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-010"
+          ],
+          "csv_row": 121
+        },
+        {
+          "id": "Cinematic_C6A-011",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 4770,
+          "last_sample": 4860,
+          "start_frame": 4755,
+          "end_frame": 4875,
+          "fps": 60.0,
+          "text": "'I it was supposed to help them...'",
+          "readings": {
+            "'I it was supposed to help them..'": 4
+          },
+          "evidence": "frames/004770.jpg",
+          "evidence_frame": 4770,
+          "box": [
+            571.0,
+            906.0,
+            1341.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6A-011"
+          ],
+          "csv_row": 122
+        },
+        {
+          "id": "Cinematic_C6A-012",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 4890,
+          "last_sample": 4950,
+          "start_frame": 4875,
+          "end_frame": 4965,
+          "fps": 60.0,
+          "text": "'but something went wrong.'",
+          "readings": {
+            "'but something went wrong.'": 2,
+            "'but something went wrong.": 1
+          },
+          "evidence": "frames/004890.jpg",
+          "evidence_frame": 4890,
+          "box": [
+            636.0,
+            908.0,
+            1282.0,
+            967.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C6A-012"
+          ],
+          "csv_row": 123
+        },
+        {
+          "id": "Cinematic_C6A-013",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 5310,
+          "last_sample": 5430,
+          "start_frame": 5295,
+          "end_frame": 5445,
+          "fps": 60.0,
+          "text": "'It began grabbing everything,'",
+          "readings": {
+            "'It began grabbing everything,'": 5
+          },
+          "evidence": "frames/005340.jpg",
+          "evidence_frame": 5340,
+          "box": [
+            610.0,
+            904.0,
+            1299.0,
+            967.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6A-013"
+          ],
+          "csv_row": 124
+        },
+        {
+          "id": "Cinematic_C6A-014",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 5460,
+          "last_sample": 5520,
+          "start_frame": 5445,
+          "end_frame": 5535,
+          "fps": 60.0,
+          "text": "'attaching it to itself.'",
+          "readings": {
+            "'attaching it to itself.'": 3
+          },
+          "evidence": "frames/005520.jpg",
+          "evidence_frame": 5520,
+          "box": [
+            718.0,
+            906.0,
+            1202.0,
+            965.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C6A-014"
+          ],
+          "csv_row": 125
+        },
+        {
+          "id": "Cinematic_C6A-015",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 5730,
+          "last_sample": 5910,
+          "start_frame": 5715,
+          "end_frame": 5925,
+          "fps": 60.0,
+          "text": "'I tried to disable it... but I was too late.'",
+          "readings": {
+            "'I tried to disable it... but I was too late.'": 7
+          },
+          "evidence": "frames/005730.jpg",
+          "evidence_frame": 5730,
+          "box": [
+            500.0,
+            908.0,
+            1412.0,
+            959.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C6A-015"
+          ],
+          "csv_row": 126
+        },
+        {
+          "id": "Cinematic_C6A-016",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 6210,
+          "last_sample": 6390,
+          "start_frame": 6195,
+          "end_frame": 6405,
+          "fps": 60.0,
+          "text": "'It buried into the core of the factory and...'",
+          "readings": {
+            "'It buried into the core of the factory and..'": 4,
+            "'It buried into the core of the factory and...'": 3
+          },
+          "evidence": "frames/006300.jpg",
+          "evidence_frame": 6300,
+          "box": [
+            460.0,
+            900.0,
+            1449.0,
+            967.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C6A-016"
+          ],
+          "csv_row": 127
+        },
+        {
+          "id": "Cinematic_C6A-017",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 6510,
+          "last_sample": 6600,
+          "start_frame": 6495,
+          "end_frame": 6615,
+          "fps": 60.0,
+          "text": "'It caused the explosion.'",
+          "readings": {
+            "'It caused the explosion.'": 4
+          },
+          "evidence": "frames/006540.jpg",
+          "evidence_frame": 6540,
+          "box": [
+            668.0,
+            901.0,
+            1241.0,
+            968.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6A-017"
+          ],
+          "csv_row": 128
+        },
+        {
+          "id": "Cinematic_C6A-018",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 7620,
+          "last_sample": 7710,
+          "start_frame": 7605,
+          "end_frame": 7725,
+          "fps": 60.0,
+          "text": "'I want to fix this.'",
+          "readings": {
+            "'I want to fix this.": 1,
+            "'I want to fix this.'": 3
+          },
+          "evidence": "frames/007650.jpg",
+          "evidence_frame": 7650,
+          "box": [
+            750.0,
+            904.0,
+            1163.0,
+            963.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6A-018"
+          ],
+          "csv_row": 129
+        },
+        {
+          "id": "Cinematic_C6A-019",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 7740,
+          "last_sample": 7830,
+          "start_frame": 7725,
+          "end_frame": 7845,
+          "fps": 60.0,
+          "text": "'I need to set things right.'",
+          "readings": {
+            "'I need to set things right.'": 4
+          },
+          "evidence": "frames/007830.jpg",
+          "evidence_frame": 7830,
+          "box": [
+            653.0,
+            900.0,
+            1256.0,
+            970.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6A-019"
+          ],
+          "csv_row": 130
+        },
+        {
+          "id": "Cinematic_C6A-020",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 7890,
+          "last_sample": 8040,
+          "start_frame": 7875,
+          "end_frame": 8055,
+          "fps": 60.0,
+          "text": "While Circuit was hesitant, he could see",
+          "readings": {
+            "While Circuit was hesitant, he could see": 6
+          },
+          "evidence": "frames/008010.jpg",
+          "evidence_frame": 8010,
+          "box": [
+            497.0,
+            904.0,
+            1420.0,
+            963.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C6A-020"
+          ],
+          "csv_row": 131
+        },
+        {
+          "id": "Cinematic_C6A-021",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 8070,
+          "last_sample": 8250,
+          "start_frame": 8055,
+          "end_frame": 8265,
+          "fps": 60.0,
+          "text": "that Atom wanted to fix the mess that he had caused.",
+          "readings": {
+            "that Atom wanted to fix the mess that he had caused.": 7
+          },
+          "evidence": "frames/008070.jpg",
+          "evidence_frame": 8070,
+          "box": [
+            337.0,
+            904.0,
+            1576.0,
+            961.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C6A-021"
+          ],
+          "csv_row": 132
+        },
+        {
+          "id": "Cinematic_C6A-022",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 8340,
+          "last_sample": 8430,
+          "start_frame": 8325,
+          "end_frame": 8445,
+          "fps": 60.0,
+          "text": "'Fixing messes is kind of what we do'",
+          "readings": {
+            "'Fixing messes is kind of what we do'": 4
+          },
+          "evidence": "frames/008370.jpg",
+          "evidence_frame": 8370,
+          "box": [
+            530.0,
+            904.0,
+            1388.0,
+            963.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6A-022"
+          ],
+          "csv_row": 133
+        },
+        {
+          "id": "Cinematic_C6A-023",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 8460,
+          "last_sample": 8490,
+          "start_frame": 8445,
+          "end_frame": 8505,
+          "fps": 60.0,
+          "text": "'Isn't it?'",
+          "readings": {
+            "'Isn't it?'": 2
+          },
+          "evidence": "frames/008460.jpg",
+          "evidence_frame": 8460,
+          "box": [
+            861.0,
+            902.0,
+            1055.0,
+            963.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C6A-023"
+          ],
+          "csv_row": 134
+        },
+        {
+          "id": "Cinematic_C6A-024",
+          "file": "Cinematic_C6A.mp4",
+          "first_sample": 8520,
+          "last_sample": 8730,
+          "start_frame": 8505,
+          "end_frame": 8745,
+          "fps": 60.0,
+          "text": "'So, team, let's fix this mess up!'",
+          "readings": {
+            "'So, team, let's fix this mess up!'": 8
+          },
+          "evidence": "frames/008580.jpg",
+          "evidence_frame": 8580,
+          "box": [
+            582.0,
+            898.0,
+            1334.0,
+            973.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C6A-024"
+          ],
+          "csv_row": 135
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked.",
+        "edits": {
+          "Cinematic_C6A-011": "'I it was supposed to help them...'",
+          "Cinematic_C6A-016": "'It buried into the core of the factory and...'"
+        }
+      }
+    },
+    "Cinematic_C6B.mp4": {
+      "info": {
+        "file": "Cinematic_C6B.mp4",
+        "source_sha256": "80382573e23508d48b40adcc1b3d37854cc111538a028635a30d90264b7ddd3b",
+        "fps": 60.0,
+        "frames": 10734,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 358,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C6B-001",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 120,
+          "last_sample": 210,
+          "start_frame": 105,
+          "end_frame": 225,
+          "fps": 60.0,
+          "text": "As the group began to leave,",
+          "readings": {
+            "As the group began to leave,": 4
+          },
+          "evidence": "frames/000150.jpg",
+          "evidence_frame": 150,
+          "box": [
+            627.0,
+            903.0,
+            1289.0,
+            970.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6B-001"
+          ],
+          "csv_row": 136
+        },
+        {
+          "id": "Cinematic_C6B-002",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 390,
+          "last_sample": 480,
+          "start_frame": 375,
+          "end_frame": 495,
+          "fps": 60.0,
+          "text": "something was lurking above.",
+          "readings": {
+            "something was lurking above.": 4
+          },
+          "evidence": "frames/000390.jpg",
+          "evidence_frame": 390,
+          "box": [
+            610.0,
+            908.0,
+            1304.0,
+            967.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6B-002"
+          ],
+          "csv_row": 137
+        },
+        {
+          "id": "Cinematic_C6B-003",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 1140,
+          "last_sample": 1410,
+          "start_frame": 1125,
+          "end_frame": 1425,
+          "fps": 60.0,
+          "text": "Atom's machine had taken on an unrecognizable form.",
+          "readings": {
+            "Atom's machine had taken on an unrecognizable form.": 10
+          },
+          "evidence": "frames/001230.jpg",
+          "evidence_frame": 1230,
+          "box": [
+            329.0,
+            904.0,
+            1583.0,
+            965.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C6B-003"
+          ],
+          "csv_row": 138
+        },
+        {
+          "id": "Cinematic_C6B-004",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 1860,
+          "last_sample": 2010,
+          "start_frame": 1845,
+          "end_frame": 2025,
+          "fps": 60.0,
+          "text": "It was time to put things to an end!",
+          "readings": {
+            "It was time to put things to an end!": 6
+          },
+          "evidence": "frames/001890.jpg",
+          "evidence_frame": 1890,
+          "box": [
+            553.0,
+            906.0,
+            1364.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C6B-004"
+          ],
+          "csv_row": 139
+        },
+        {
+          "id": "Cinematic_C6B-005",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 6660,
+          "last_sample": 6750,
+          "start_frame": 6645,
+          "end_frame": 6765,
+          "fps": 60.0,
+          "text": "But with his ship damaged,",
+          "readings": {
+            "But with his ship damaged,": 4
+          },
+          "evidence": "frames/006750.jpg",
+          "evidence_frame": 6750,
+          "box": [
+            640.0,
+            900.0,
+            1273.0,
+            970.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C6B-005"
+          ],
+          "csv_row": 140
+        },
+        {
+          "id": "Cinematic_C6B-006",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 6780,
+          "last_sample": 6930,
+          "start_frame": 6765,
+          "end_frame": 6945,
+          "fps": 60.0,
+          "text": "they were forced to make an emergency landing.",
+          "readings": {
+            "they were forced to make an emergency landing.": 6
+          },
+          "evidence": "frames/006810.jpg",
+          "evidence_frame": 6810,
+          "box": [
+            396.0,
+            904.0,
+            1518.0,
+            969.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C6B-006"
+          ],
+          "csv_row": 141
+        },
+        {
+          "id": "Cinematic_C6B-007",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 8520,
+          "last_sample": 8640,
+          "start_frame": 8505,
+          "end_frame": 8655,
+          "fps": 60.0,
+          "text": "Unfortunately for our friends,",
+          "readings": {
+            "Unfortunately for our friends,": 5
+          },
+          "evidence": "frames/008580.jpg",
+          "evidence_frame": 8580,
+          "box": [
+            618.0,
+            904.0,
+            1297.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C6B-007"
+          ],
+          "csv_row": 142
+        },
+        {
+          "id": "Cinematic_C6B-008",
+          "file": "Cinematic_C6B.mp4",
+          "first_sample": 8730,
+          "last_sample": 8790,
+          "start_frame": 8715,
+          "end_frame": 8805,
+          "fps": 60.0,
+          "text": "the fight wasn't over.",
+          "readings": {
+            "the fight wasn't over.": 3
+          },
+          "evidence": "frames/008730.jpg",
+          "evidence_frame": 8730,
+          "box": [
+            718.0,
+            910.0,
+            1196.0,
+            963.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C6B-008"
+          ],
+          "csv_row": 143
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked."
+      }
+    },
+    "Cinematic_C7.mp4": {
+      "info": {
+        "file": "Cinematic_C7.mp4",
+        "source_sha256": "3eb6ebb5043ab95961a4007b1850148b2f011c9cbe061d8b6f899c3d955688d3",
+        "fps": 60.0,
+        "frames": 15563,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 519,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C7-001",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 10500,
+          "last_sample": 10770,
+          "start_frame": 10485,
+          "end_frame": 10785,
+          "fps": 60.0,
+          "text": "With a final whimper, Buddy had shut down.",
+          "readings": {
+            "With a final whimper, Buddy had shut down.": 10
+          },
+          "evidence": "frames/010530.jpg",
+          "evidence_frame": 10530,
+          "box": [
+            454.0,
+            904.0,
+            1462.0,
+            965.0
+          ],
+          "occurrences": 10,
+          "sample_ids": [
+            "Cinematic_C7-001"
+          ],
+          "csv_row": 144
+        },
+        {
+          "id": "Cinematic_C7-002",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 11040,
+          "last_sample": 11250,
+          "start_frame": 11025,
+          "end_frame": 11265,
+          "fps": 60.0,
+          "text": "'Bag Boy, your... your bag!'",
+          "readings": {
+            "'Bag Boy, your.. your bag!'": 2,
+            "'Bag Boy, your. your bag!'": 1,
+            "'Bag Boy, your... your bag!'": 5
+          },
+          "evidence": "frames/011250.jpg",
+          "evidence_frame": 11250,
+          "box": [
+            653.0,
+            904.0,
+            1265.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C7-002"
+          ],
+          "csv_row": 145
+        },
+        {
+          "id": "Cinematic_C7-003",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 11340,
+          "last_sample": 11490,
+          "start_frame": 11325,
+          "end_frame": 11505,
+          "fps": 60.0,
+          "text": "'I don't care! We need to do something.'",
+          "readings": {
+            "'I don't care! We need to do something.'": 6
+          },
+          "evidence": "frames/011370.jpg",
+          "evidence_frame": 11370,
+          "box": [
+            502.0,
+            902.0,
+            1407.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C7-003"
+          ],
+          "csv_row": 146
+        },
+        {
+          "id": "Cinematic_C7-004",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 11520,
+          "last_sample": 11580,
+          "start_frame": 11505,
+          "end_frame": 11595,
+          "fps": 60.0,
+          "text": "said Bag Boy.",
+          "readings": {
+            "said Bag Boy.": 3
+          },
+          "evidence": "frames/011550.jpg",
+          "evidence_frame": 11550,
+          "box": [
+            798.0,
+            901.0,
+            1115.0,
+            970.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C7-004"
+          ],
+          "csv_row": 40
+        },
+        {
+          "id": "Cinematic_C7-005",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 11760,
+          "last_sample": 11790,
+          "start_frame": 11745,
+          "end_frame": 11805,
+          "fps": 60.0,
+          "text": "'The Kingdom!'",
+          "readings": {
+            "'The Kingdom!'": 2
+          },
+          "evidence": "frames/011760.jpg",
+          "evidence_frame": 11760,
+          "box": [
+            783.0,
+            897.0,
+            1133.0,
+            970.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C7-005"
+          ],
+          "csv_row": 147
+        },
+        {
+          "id": "Cinematic_C7-006",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 11820,
+          "last_sample": 11880,
+          "start_frame": 11805,
+          "end_frame": 11895,
+          "fps": 60.0,
+          "text": "said Flick.",
+          "readings": {
+            "said Flick.": 2
+          },
+          "evidence": "frames/011850.jpg",
+          "evidence_frame": 11850,
+          "box": [
+            837.0,
+            904.0,
+            1079.0,
+            963.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C7-006",
+            "Cinematic_C7-007"
+          ],
+          "csv_row": 148
+        },
+        {
+          "id": "Cinematic_C7-008",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 11910,
+          "last_sample": 12090,
+          "start_frame": 11895,
+          "end_frame": 12105,
+          "fps": 60.0,
+          "text": "'They respect me. Maybe I can ask for their help?'",
+          "readings": {
+            "'They respect me. Maybe I can ask for their help?'": 7
+          },
+          "evidence": "frames/011910.jpg",
+          "evidence_frame": 11910,
+          "box": [
+            387.0,
+            904.0,
+            1527.0,
+            965.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C7-008"
+          ],
+          "csv_row": 149
+        },
+        {
+          "id": "Cinematic_C7-009",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 12120,
+          "last_sample": 12210,
+          "start_frame": 12105,
+          "end_frame": 12225,
+          "fps": 60.0,
+          "text": "'I'll make it there tonight if I'm quick!'",
+          "readings": {
+            "'I'll make it there tonight if I'm quick!'": 4
+          },
+          "evidence": "frames/012210.jpg",
+          "evidence_frame": 12210,
+          "box": [
+            532.0,
+            906.0,
+            1382.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C7-009"
+          ],
+          "csv_row": 150
+        },
+        {
+          "id": "Cinematic_C7-010",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 12300,
+          "last_sample": 12390,
+          "start_frame": 12285,
+          "end_frame": 12405,
+          "fps": 60.0,
+          "text": "'Flick, please don't leave me.'",
+          "readings": {
+            "'Flick, please don't leave me.'": 4
+          },
+          "evidence": "frames/012300.jpg",
+          "evidence_frame": 12300,
+          "box": [
+            625.0,
+            906.0,
+            1293.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C7-010"
+          ],
+          "csv_row": 151
+        },
+        {
+          "id": "Cinematic_C7-011",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 12480,
+          "last_sample": 12570,
+          "start_frame": 12465,
+          "end_frame": 12585,
+          "fps": 60.0,
+          "text": "'If it can help Buddy, I've got to do it.'",
+          "readings": {
+            "'If it can help Buddy, I've got to do it.'": 4
+          },
+          "evidence": "frames/012540.jpg",
+          "evidence_frame": 12540,
+          "box": [
+            536.0,
+            906.0,
+            1380.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C7-011"
+          ],
+          "csv_row": 152
+        },
+        {
+          "id": "Cinematic_C7-012",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 12690,
+          "last_sample": 12810,
+          "start_frame": 12675,
+          "end_frame": 12825,
+          "fps": 60.0,
+          "text": "'There's a junk yard not far from here.'",
+          "readings": {
+            "'There's a junk yard not far from here.'": 5
+          },
+          "evidence": "frames/012750.jpg",
+          "evidence_frame": 12750,
+          "box": [
+            521.0,
+            904.0,
+            1392.0,
+            963.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-012"
+          ],
+          "csv_row": 153
+        },
+        {
+          "id": "Cinematic_C7-013",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 12840,
+          "last_sample": 12930,
+          "start_frame": 12825,
+          "end_frame": 12945,
+          "fps": 60.0,
+          "text": "'I get stuff from there all the time.'",
+          "readings": {
+            "'I get stuff from there all the time.'": 4
+          },
+          "evidence": "frames/012930.jpg",
+          "evidence_frame": 12930,
+          "box": [
+            562.0,
+            902.0,
+            1353.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C7-013"
+          ],
+          "csv_row": 154
+        },
+        {
+          "id": "Cinematic_C7-014",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 12960,
+          "last_sample": 13080,
+          "start_frame": 12945,
+          "end_frame": 13095,
+          "fps": 60.0,
+          "text": "'That's our best bet at fixing Buddy.'",
+          "readings": {
+            "'That's our best bet at fixing Buddy.'": 5
+          },
+          "evidence": "frames/013080.jpg",
+          "evidence_frame": 13080,
+          "box": [
+            547.0,
+            902.0,
+            1366.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-014"
+          ],
+          "csv_row": 155
+        },
+        {
+          "id": "Cinematic_C7-015",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13110,
+          "last_sample": 13140,
+          "start_frame": 13095,
+          "end_frame": 13155,
+          "fps": 60.0,
+          "text": "said Atom.",
+          "readings": {
+            "said Atom.": 2
+          },
+          "evidence": "frames/013110.jpg",
+          "evidence_frame": 13110,
+          "box": [
+            832.0,
+            908.0,
+            1085.0,
+            961.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C7-015"
+          ],
+          "csv_row": 156
+        },
+        {
+          "id": "Cinematic_C7-016",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13170,
+          "last_sample": 13350,
+          "start_frame": 13155,
+          "end_frame": 13365,
+          "fps": 60.0,
+          "text": "'But my ship is busted. It's gonna take some time.'",
+          "readings": {
+            "'But my ship is busted. It's gonna take some time.'": 6,
+            "'But my ship is busted. It's gonna take some time.": 1
+          },
+          "evidence": "frames/013170.jpg",
+          "evidence_frame": 13170,
+          "box": [
+            385.0,
+            906.0,
+            1531.0,
+            963.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C7-016"
+          ],
+          "csv_row": 157
+        },
+        {
+          "id": "Cinematic_C7-017",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13380,
+          "last_sample": 13470,
+          "start_frame": 13365,
+          "end_frame": 13485,
+          "fps": 60.0,
+          "text": "'Then I'll go.'",
+          "readings": {
+            "'Then I'll go.'": 4
+          },
+          "evidence": "frames/013380.jpg",
+          "evidence_frame": 13380,
+          "box": [
+            811.0,
+            902.0,
+            1111.0,
+            969.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C7-017"
+          ],
+          "csv_row": 158
+        },
+        {
+          "id": "Cinematic_C7-018",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13500,
+          "last_sample": 13530,
+          "start_frame": 13485,
+          "end_frame": 13545,
+          "fps": 60.0,
+          "text": "said Bag Boy.",
+          "readings": {
+            "said Bag Boy.": 2
+          },
+          "evidence": "frames/013500.jpg",
+          "evidence_frame": 13500,
+          "box": [
+            800.0,
+            903.0,
+            1118.0,
+            970.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C7-018"
+          ],
+          "csv_row": 40
+        },
+        {
+          "id": "Cinematic_C7-019",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13590,
+          "last_sample": 13620,
+          "start_frame": 13575,
+          "end_frame": 13635,
+          "fps": 60.0,
+          "text": "'I'll come with you!'",
+          "readings": {
+            "'I'll come with you!'": 2
+          },
+          "evidence": "frames/013620.jpg",
+          "evidence_frame": 13620,
+          "box": [
+            733.0,
+            902.0,
+            1180.0,
+            967.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C7-019"
+          ],
+          "csv_row": 159
+        },
+        {
+          "id": "Cinematic_C7-020",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13650,
+          "last_sample": 13680,
+          "start_frame": 13635,
+          "end_frame": 13695,
+          "fps": 60.0,
+          "text": "said Circuit.",
+          "readings": {
+            "said Circuit.": 2
+          },
+          "evidence": "frames/013650.jpg",
+          "evidence_frame": 13650,
+          "box": [
+            817.0,
+            904.0,
+            1100.0,
+            963.0
+          ],
+          "occurrences": 2,
+          "sample_ids": [
+            "Cinematic_C7-020"
+          ],
+          "csv_row": 160
+        },
+        {
+          "id": "Cinematic_C7-021",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13740,
+          "last_sample": 13860,
+          "start_frame": 13725,
+          "end_frame": 13875,
+          "fps": 60.0,
+          "text": "'No. I need someone looking over him.'",
+          "readings": {
+            "'No. I need someone looking over him.'": 4,
+            "'No. I need someone looking over him.": 1
+          },
+          "evidence": "frames/013860.jpg",
+          "evidence_frame": 13860,
+          "box": [
+            510.0,
+            902.0,
+            1401.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-021"
+          ],
+          "csv_row": 161
+        },
+        {
+          "id": "Cinematic_C7-022",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 13890,
+          "last_sample": 14010,
+          "start_frame": 13875,
+          "end_frame": 14025,
+          "fps": 60.0,
+          "text": "'Please, take care of him for me.'",
+          "readings": {
+            "'Please, take care of him for me.'": 5
+          },
+          "evidence": "frames/013890.jpg",
+          "evidence_frame": 13890,
+          "box": [
+            584.0,
+            906.0,
+            1332.0,
+            963.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-022"
+          ],
+          "csv_row": 162
+        },
+        {
+          "id": "Cinematic_C7-023",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 14070,
+          "last_sample": 14190,
+          "start_frame": 14055,
+          "end_frame": 14205,
+          "fps": 60.0,
+          "text": "'I'll do everything to fix him, Bag Boy.'",
+          "readings": {
+            "'I'll do everything to fix him, Bag Boy.'": 5
+          },
+          "evidence": "frames/014100.jpg",
+          "evidence_frame": 14100,
+          "box": [
+            528.0,
+            902.0,
+            1382.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-023"
+          ],
+          "csv_row": 163
+        },
+        {
+          "id": "Cinematic_C7-024",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 14220,
+          "last_sample": 14340,
+          "start_frame": 14205,
+          "end_frame": 14355,
+          "fps": 60.0,
+          "text": "'Bring back whatever parts you can.'",
+          "readings": {
+            "'Bring back whatever parts you can.'": 4,
+            "'Bring back whatever parts you can.": 1
+          },
+          "evidence": "frames/014250.jpg",
+          "evidence_frame": 14250,
+          "box": [
+            541.0,
+            900.0,
+            1373.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-024"
+          ],
+          "csv_row": 164
+        },
+        {
+          "id": "Cinematic_C7-025",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 14430,
+          "last_sample": 14580,
+          "start_frame": 14415,
+          "end_frame": 14595,
+          "fps": 60.0,
+          "text": "And so our friends went their seperate ways",
+          "readings": {
+            "And so our friends went their seperate ways": 6
+          },
+          "evidence": "frames/014430.jpg",
+          "evidence_frame": 14430,
+          "box": [
+            448.0,
+            904.0,
+            1468.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C7-025"
+          ],
+          "csv_row": 165
+        },
+        {
+          "id": "Cinematic_C7-026",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 14610,
+          "last_sample": 14790,
+          "start_frame": 14595,
+          "end_frame": 14805,
+          "fps": 60.0,
+          "text": "to try and save the one who had helped them for so long.",
+          "readings": {
+            "to try and save the one who had helped them for so long.": 7
+          },
+          "evidence": "frames/014670.jpg",
+          "evidence_frame": 14670,
+          "box": [
+            301.0,
+            906.0,
+            1613.0,
+            965.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_C7-026"
+          ],
+          "csv_row": 166
+        },
+        {
+          "id": "Cinematic_C7-027",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 14940,
+          "last_sample": 15090,
+          "start_frame": 14925,
+          "end_frame": 15105,
+          "fps": 60.0,
+          "text": "It was now that it truly sank in.",
+          "readings": {
+            "It was now that it truly sank in.": 6
+          },
+          "evidence": "frames/014940.jpg",
+          "evidence_frame": 14940,
+          "box": [
+            601.0,
+            906.0,
+            1312.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C7-027"
+          ],
+          "csv_row": 167
+        },
+        {
+          "id": "Cinematic_C7-028",
+          "file": "Cinematic_C7.mp4",
+          "first_sample": 15180,
+          "last_sample": 15300,
+          "start_frame": 15165,
+          "end_frame": 15315,
+          "fps": 60.0,
+          "text": "Bag Boy was on his own.",
+          "readings": {
+            "Bag Boy was on his own.": 5
+          },
+          "evidence": "frames/015180.jpg",
+          "evidence_frame": 15180,
+          "box": [
+            670.0,
+            906.0,
+            1248.0,
+            965.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C7-028"
+          ],
+          "csv_row": 168
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked.",
+        "merge": {
+          "Cinematic_C7-007": "Cinematic_C7-006"
+        }
+      }
+    },
+    "Cinematic_C8.mp4": {
+      "info": {
+        "file": "Cinematic_C8.mp4",
+        "source_sha256": "a9223b2148701911a43c6258a701483a9d705284b3050df43d54937899835851",
+        "fps": 60.0,
+        "frames": 4080,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 136,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_C8-001",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 90,
+          "last_sample": 180,
+          "start_frame": 75,
+          "end_frame": 195,
+          "fps": 60.0,
+          "text": "After meeting Lockett, the promise",
+          "readings": {
+            "After meeting Lockett, the promise": 4
+          },
+          "evidence": "frames/000090.jpg",
+          "evidence_frame": 90,
+          "box": [
+            553.0,
+            906.0,
+            1362.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C8-001"
+          ],
+          "csv_row": 169
+        },
+        {
+          "id": "Cinematic_C8-002",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 210,
+          "last_sample": 420,
+          "start_frame": 195,
+          "end_frame": 435,
+          "fps": 60.0,
+          "text": "of being able to save Buddy kept Bag Boy going!",
+          "readings": {
+            "of being able to save Buddy kept Bag Boy going!": 8
+          },
+          "evidence": "frames/000240.jpg",
+          "evidence_frame": 240,
+          "box": [
+            402.0,
+            906.0,
+            1513.0,
+            965.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C8-002"
+          ],
+          "csv_row": 170
+        },
+        {
+          "id": "Cinematic_C8-003",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 540,
+          "last_sample": 750,
+          "start_frame": 525,
+          "end_frame": 765,
+          "fps": 60.0,
+          "text": "Lockett had told Bag Boy of a robot he knew.",
+          "readings": {
+            "Lockett had told Bag Boy of a robot he knew.": 8
+          },
+          "evidence": "frames/000630.jpg",
+          "evidence_frame": 630,
+          "box": [
+            443.0,
+            906.0,
+            1473.0,
+            963.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C8-003"
+          ],
+          "csv_row": 171
+        },
+        {
+          "id": "Cinematic_C8-004",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 780,
+          "last_sample": 900,
+          "start_frame": 765,
+          "end_frame": 915,
+          "fps": 60.0,
+          "text": "A giant named Proto.",
+          "readings": {
+            "A giant named Proto.": 5
+          },
+          "evidence": "frames/000810.jpg",
+          "evidence_frame": 810,
+          "box": [
+            711.0,
+            910.0,
+            1202.0,
+            963.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C8-004"
+          ],
+          "csv_row": 172
+        },
+        {
+          "id": "Cinematic_C8-005",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 1050,
+          "last_sample": 1260,
+          "start_frame": 1035,
+          "end_frame": 1275,
+          "fps": 60.0,
+          "text": "These were the kinds of tales you only heard in legends.",
+          "readings": {
+            "These were the kinds of tales you only heard in legends.": 8
+          },
+          "evidence": "frames/001050.jpg",
+          "evidence_frame": 1050,
+          "box": [
+            309.0,
+            900.0,
+            1604.0,
+            967.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C8-005"
+          ],
+          "csv_row": 173
+        },
+        {
+          "id": "Cinematic_C8-006",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 1380,
+          "last_sample": 1470,
+          "start_frame": 1365,
+          "end_frame": 1485,
+          "fps": 60.0,
+          "text": "They traveled far from the junkyard",
+          "readings": {
+            "They traveled far from the junkyard": 4
+          },
+          "evidence": "frames/001380.jpg",
+          "evidence_frame": 1380,
+          "box": [
+            553.0,
+            906.0,
+            1366.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C8-006"
+          ],
+          "csv_row": 174
+        },
+        {
+          "id": "Cinematic_C8-007",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 1500,
+          "last_sample": 1650,
+          "start_frame": 1485,
+          "end_frame": 1665,
+          "fps": 60.0,
+          "text": "into an area with a large structure.",
+          "readings": {
+            "into an area with a large structure.": 6
+          },
+          "evidence": "frames/001530.jpg",
+          "evidence_frame": 1530,
+          "box": [
+            556.0,
+            904.0,
+            1356.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C8-007"
+          ],
+          "csv_row": 175
+        },
+        {
+          "id": "Cinematic_C8-008",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 1800,
+          "last_sample": 1890,
+          "start_frame": 1785,
+          "end_frame": 1905,
+          "fps": 60.0,
+          "text": "It towered over both of them.",
+          "readings": {
+            "It towered over both of them.": 4
+          },
+          "evidence": "frames/001830.jpg",
+          "evidence_frame": 1830,
+          "box": [
+            620.0,
+            904.0,
+            1297.0,
+            963.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C8-008"
+          ],
+          "csv_row": 176
+        },
+        {
+          "id": "Cinematic_C8-009",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 2130,
+          "last_sample": 2340,
+          "start_frame": 2115,
+          "end_frame": 2355,
+          "fps": 60.0,
+          "text": "Through all of his adventures and all his journeys,",
+          "readings": {
+            "Through all of his adventures and all his journeys,": 8
+          },
+          "evidence": "frames/002310.jpg",
+          "evidence_frame": 2310,
+          "box": [
+            379.0,
+            900.0,
+            1535.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_C8-009"
+          ],
+          "csv_row": 177
+        },
+        {
+          "id": "Cinematic_C8-010",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 2370,
+          "last_sample": 2520,
+          "start_frame": 2355,
+          "end_frame": 2535,
+          "fps": 60.0,
+          "text": "Bag Boy had never seen anything like it.",
+          "readings": {
+            "Bag Boy had never seen anything like it.": 6
+          },
+          "evidence": "frames/002400.jpg",
+          "evidence_frame": 2400,
+          "box": [
+            497.0,
+            902.0,
+            1420.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_C8-010"
+          ],
+          "csv_row": 178
+        },
+        {
+          "id": "Cinematic_C8-011",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 2640,
+          "last_sample": 2760,
+          "start_frame": 2625,
+          "end_frame": 2775,
+          "fps": 60.0,
+          "text": "He knew this place was special,",
+          "readings": {
+            "He knew this place was special,": 5
+          },
+          "evidence": "frames/002640.jpg",
+          "evidence_frame": 2640,
+          "box": [
+            584.0,
+            904.0,
+            1328.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C8-011"
+          ],
+          "csv_row": 179
+        },
+        {
+          "id": "Cinematic_C8-012",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 2790,
+          "last_sample": 2910,
+          "start_frame": 2775,
+          "end_frame": 2925,
+          "fps": 60.0,
+          "text": "a real shot at saving Buddy.",
+          "readings": {
+            "a real shot at saving Buddy.": 5
+          },
+          "evidence": "frames/002820.jpg",
+          "evidence_frame": 2820,
+          "box": [
+            633.0,
+            904.0,
+            1280.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C8-012"
+          ],
+          "csv_row": 180
+        },
+        {
+          "id": "Cinematic_C8-013",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 3210,
+          "last_sample": 3330,
+          "start_frame": 3195,
+          "end_frame": 3345,
+          "fps": 60.0,
+          "text": "What he didn't know, however",
+          "readings": {
+            "What he didn't know, however": 5
+          },
+          "evidence": "frames/003240.jpg",
+          "evidence_frame": 3240,
+          "box": [
+            614.0,
+            901.0,
+            1308.0,
+            968.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_C8-013"
+          ],
+          "csv_row": 181
+        },
+        {
+          "id": "Cinematic_C8-014",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 3360,
+          "last_sample": 3450,
+          "start_frame": 3345,
+          "end_frame": 3465,
+          "fps": 60.0,
+          "text": "was how close he was",
+          "readings": {
+            "was how close he was": 4
+          },
+          "evidence": "frames/003360.jpg",
+          "evidence_frame": 3360,
+          "box": [
+            698.0,
+            906.0,
+            1222.0,
+            965.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_C8-014"
+          ],
+          "csv_row": 182
+        },
+        {
+          "id": "Cinematic_C8-015",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 3480,
+          "last_sample": 3540,
+          "start_frame": 3465,
+          "end_frame": 3555,
+          "fps": 60.0,
+          "text": "to meeting...",
+          "readings": {
+            "to meeting...": 2,
+            "to meeting.": 1
+          },
+          "evidence": "frames/003510.jpg",
+          "evidence_frame": 3510,
+          "box": [
+            803.0,
+            903.0,
+            1111.0,
+            972.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C8-015"
+          ],
+          "csv_row": 183
+        },
+        {
+          "id": "Cinematic_C8-016",
+          "file": "Cinematic_C8.mp4",
+          "first_sample": 3600,
+          "last_sample": 3660,
+          "start_frame": 3585,
+          "end_frame": 3675,
+          "fps": 60.0,
+          "text": "me.",
+          "readings": {
+            "me.": 3
+          },
+          "evidence": "frames/003630.jpg",
+          "evidence_frame": 3630,
+          "box": [
+            913.0,
+            918.0,
+            1007.0,
+            961.0
+          ],
+          "occurrences": 3,
+          "sample_ids": [
+            "Cinematic_C8-016"
+          ],
+          "csv_row": 184
+        }
+      ],
+      "visual_review": {
+        "evidence": "Bottom-center contact sheets visually checked."
+      }
+    },
+    "Cinematic_C9.mp4": {
+      "info": {
+        "file": "Cinematic_C9.mp4",
+        "source_sha256": "a623e2db7d02cac06b59da5cdd814c9a73d27b3e0b99b9440b92a5e35c4eb1f2",
+        "fps": 60.0,
+        "frames": 25810,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 861,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [],
+      "visual_review": {
+        "evidence": "Bottom-center samples and a 15-second full-frame storyboard show no burned-in dialogue captions. OCR hits are price tags on scene objects."
+      }
+    },
+    "Cinematic_Credits.mp4": {
+      "info": {
+        "file": "Cinematic_Credits.mp4",
+        "source_sha256": "fb99cb6f867ff889dcafda56fe03480c2e1cbb38c19687bcede010a9938c8368",
+        "fps": 60.0,
+        "frames": 7744,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 259,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [
+        {
+          "id": "Cinematic_Credits-001",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 300,
+          "last_sample": 480,
+          "start_frame": 285,
+          "end_frame": 495,
+          "fps": 60.0,
+          "text": "Today, I want to tell you a story.",
+          "readings": {
+            "Today, I want to tell you a story.": 7
+          },
+          "evidence": "frames/000300.jpg",
+          "evidence_frame": 300,
+          "box": [
+            588.0,
+            900.0,
+            1327.0,
+            971.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_Credits-001"
+          ],
+          "csv_row": 1
+        },
+        {
+          "id": "Cinematic_Credits-002",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 540,
+          "last_sample": 660,
+          "start_frame": 525,
+          "end_frame": 675,
+          "fps": 60.0,
+          "text": "A tale that's very close to me.",
+          "readings": {
+            "A tale that's very close to me.": 5
+          },
+          "evidence": "frames/000660.jpg",
+          "evidence_frame": 660,
+          "box": [
+            610.0,
+            902.0,
+            1304.0,
+            969.0
+          ],
+          "occurrences": 5,
+          "sample_ids": [
+            "Cinematic_Credits-002"
+          ],
+          "csv_row": 2
+        },
+        {
+          "id": "Cinematic_Credits-003",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 720,
+          "last_sample": 870,
+          "start_frame": 705,
+          "end_frame": 885,
+          "fps": 60.0,
+          "text": "In a world where humans were no more.",
+          "readings": {
+            "In a world where humans were no more.": 6
+          },
+          "evidence": "frames/000720.jpg",
+          "evidence_frame": 720,
+          "box": [
+            497.0,
+            904.0,
+            1421.0,
+            963.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_Credits-003"
+          ],
+          "csv_row": 3
+        },
+        {
+          "id": "Cinematic_Credits-004",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 930,
+          "last_sample": 1140,
+          "start_frame": 915,
+          "end_frame": 1155,
+          "fps": 60.0,
+          "text": "Teeny tiny robots, just the size of a bug,",
+          "readings": {
+            "Teeny tiny robots, just the size of a bug,": 7,
+            "Teeny tiny robots, just the size of a bug.": 1
+          },
+          "evidence": "frames/000990.jpg",
+          "evidence_frame": 990,
+          "box": [
+            493.0,
+            900.0,
+            1421.0,
+            969.0
+          ],
+          "occurrences": 8,
+          "sample_ids": [
+            "Cinematic_Credits-004"
+          ],
+          "csv_row": 4
+        },
+        {
+          "id": "Cinematic_Credits-005",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 1170,
+          "last_sample": 1320,
+          "start_frame": 1155,
+          "end_frame": 1335,
+          "fps": 60.0,
+          "text": "lived amongst the remnants of the past.",
+          "readings": {
+            "lived amongst the remnants of the past.": 6
+          },
+          "evidence": "frames/001170.jpg",
+          "evidence_frame": 1170,
+          "box": [
+            493.0,
+            902.0,
+            1423.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_Credits-005"
+          ],
+          "csv_row": 5
+        },
+        {
+          "id": "Cinematic_Credits-006",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 1380,
+          "last_sample": 1560,
+          "start_frame": 1365,
+          "end_frame": 1575,
+          "fps": 60.0,
+          "text": "Buddy, who lived atop the highest peak in the village,",
+          "readings": {
+            "Buddy, who lived atop the highest peak in the village,": 7
+          },
+          "evidence": "frames/001470.jpg",
+          "evidence_frame": 1470,
+          "box": [
+            348.0,
+            904.0,
+            1568.0,
+            969.0
+          ],
+          "occurrences": 7,
+          "sample_ids": [
+            "Cinematic_Credits-006"
+          ],
+          "csv_row": 6
+        },
+        {
+          "id": "Cinematic_Credits-007",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 1590,
+          "last_sample": 1680,
+          "start_frame": 1575,
+          "end_frame": 1695,
+          "fps": 60.0,
+          "text": "was a charming, wobbly fellow.",
+          "readings": {
+            "was a charming, wobbly fellow.": 4
+          },
+          "evidence": "frames/001680.jpg",
+          "evidence_frame": 1680,
+          "box": [
+            590.0,
+            900.0,
+            1321.0,
+            969.0
+          ],
+          "occurrences": 4,
+          "sample_ids": [
+            "Cinematic_Credits-007"
+          ],
+          "csv_row": 7
+        },
+        {
+          "id": "Cinematic_Credits-008",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 1740,
+          "last_sample": 1890,
+          "start_frame": 1725,
+          "end_frame": 1905,
+          "fps": 60.0,
+          "text": "His best friend, Bag Boy, and his...",
+          "readings": {
+            "His best friend, Bag Boy, and his...": 6
+          },
+          "evidence": "frames/001860.jpg",
+          "evidence_frame": 1860,
+          "box": [
+            560.0,
+            906.0,
+            1351.0,
+            965.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_Credits-008"
+          ],
+          "csv_row": 8
+        },
+        {
+          "id": "Cinematic_Credits-009",
+          "file": "Cinematic_Credits.mp4",
+          "first_sample": 1920,
+          "last_sample": 2070,
+          "start_frame": 1905,
+          "end_frame": 2085,
+          "fps": 60.0,
+          "text": "peculiar cat lived next door.",
+          "readings": {
+            "peculiar cat lived next door.": 6
+          },
+          "evidence": "frames/001920.jpg",
+          "evidence_frame": 1920,
+          "box": [
+            634.0,
+            908.0,
+            1276.0,
+            967.0
+          ],
+          "occurrences": 6,
+          "sample_ids": [
+            "Cinematic_Credits-009"
+          ],
+          "csv_row": 9
+        }
+      ],
+      "visual_review": {
+        "evidence": "The first nine are narrated captions repeated from chapter one. The remaining 19 matches are scrolling credit text.",
+        "exclude_from": 10
+      }
+    },
+    "SaSwTw.mp4": {
+      "info": {
+        "file": "SaSwTw.mp4",
+        "source_sha256": "179c60561fa890e2638624aaeb7981185be715dd8c08b0e0217100ee7ea760bd",
+        "fps": 60.0,
+        "frames": 665,
+        "width": 1920,
+        "height": 1080,
+        "crop": [
+          67,
+          810,
+          1853,
+          1065
+        ],
+        "step": 30,
+        "samples": 23,
+        "recognition_errors": 0,
+        "ocr": {
+          "adapter": 6,
+          "rapidocr": "3.10.0",
+          "onnxruntime": "1.31.0",
+          "language": "ch",
+          "numpy": "2.5.4",
+          "pillow": "13.0.0",
+          "opencv": "5.0.0.93",
+          "box_threshold": 0.35,
+          "threads": 4,
+          "models": {
+            "Det": {
+              "file": "PP-OCRv6_det_medium.onnx",
+              "sha256": "92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            },
+            "Rec": {
+              "file": "PP-OCRv6_rec_medium.onnx",
+              "sha256": "eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b",
+              "providers": [
+                "CUDAExecutionProvider",
+                "CPUExecutionProvider"
+              ]
+            }
+          },
+          "model_size": "medium",
+          "device": "cuda"
+        }
+      },
+      "cues": [],
+      "visual_review": {
+        "evidence": "Full-frame one-second storyboard shows studio and funding logos."
+      }
+    }
+  }
+}

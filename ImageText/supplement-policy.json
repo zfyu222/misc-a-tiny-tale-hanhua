@@ -1,0 +1,27 @@
+{
+  "script": "any",
+  "negative_samples": 0,
+  "weak_samples": 0,
+  "ordinary_samples": 0,
+  "qwen_batch": 20,
+  "images": {
+    "PlatformerToolkit/Assets/StaticMesh/Chapter2/Soap_DefaultMaterial_Normal.png": {
+      "known_text": true,
+      "risks": [
+        "degraded_art"
+      ]
+    },
+    "PlatformerToolkit/Assets/StaticMesh/Chapter6/c6signPAINRT_DefaultMaterial_BaseColor.png": {
+      "known_text": true,
+      "risks": [
+        "degraded_art"
+      ]
+    },
+    "PlatformerToolkit/Assets/StaticMesh/Chapter7/PAINT_Crouch1_DefaultMaterial_BaseColor.png": {
+      "known_text": true,
+      "risks": [
+        "degraded_art"
+      ]
+    }
+  }
+}

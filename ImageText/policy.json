@@ -1,0 +1,18 @@
+{
+  "script": "latin",
+  "negative_samples": 20,
+  "weak_samples": 10,
+  "ordinary_samples": 10,
+  "qwen_batch": 300,
+  "images": {
+    "PlatformerToolkit/UI/PauseMenu/InstructPC.png": {
+      "known_text": true
+    },
+    "PlatformerToolkit/Assets/Graphics/Misc_logo2.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    }
+  }
+}

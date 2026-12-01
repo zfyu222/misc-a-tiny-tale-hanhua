@@ -1,0 +1,45 @@
+{
+  "game_version": "1.0.5 (Build 19456627)",
+  "platform": "Steam Windows",
+  "translation_sha256": "4f8d04a862e29d8848706f474dd711298f25f18b577675aed1db79e8a8c70336",
+  "payload_files": [
+    {
+      "sha256": "7fd4589edad32d8a85660e80897779db171bec16d39b5626a02901487bee81a5",
+      "game_path": "MiscATinyTale/Content/Paks/MiscATinyTale_SC_P.pak"
+    }
+  ],
+  "checks": [
+    {
+      "category": "fonts",
+      "status": "pass",
+      "scene": "主菜单与第一章开场对白",
+      "notes": "简体字形及标点均成功渲染"
+    },
+    {
+      "category": "layout",
+      "status": "pass",
+      "scene": "第一章数据面板与开场对白",
+      "notes": "检查标题、任务状态换行和对话框内显示"
+    },
+    {
+      "category": "ui",
+      "status": "pass",
+      "scene": "主菜单及手柄操作页",
+      "notes": "所有样本按钮和操作标签可读"
+    },
+    {
+      "category": "dialogue",
+      "status": "pass",
+      "scene": "花园村袋仔开场",
+      "notes": "角色标签和对白正文按预期显示"
+    },
+    {
+      "category": "quest",
+      "status": "pass",
+      "scene": "花园村章节任务完成状态",
+      "notes": "章节面板成功显示格斯挑战与任务完成状态标签，抽查该界面的显示"
+    }
+  ],
+  "quality_report_hash": "9e614354d26737ce04f3fc5c61e31a3f73f4081ecadcc8e989956616f0fcd8ad",
+  "status": "passed"
+}

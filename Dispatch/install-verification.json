@@ -1,0 +1,15 @@
+{
+  "archive": "奇妙小故事_子非鱼汉化1.0.zip",
+  "installed_files": 11,
+  "recovered_original_movies": 10,
+  "unchanged_user_settings": true,
+  "repeated_install_without_writes": true,
+  "framework_scripts": "Windows PowerShell 5.1 and Windows cmd.exe",
+  "renderer": "Verified codec, dimensions, frame count, playback time and original audio for every generated movie.",
+  "coverage": "Steam Windows 1.0.5 (Build 19456627)",
+  "zip_sha256": "57681605a29ead4f54f95b92bd0be5faf7cbe98169517ac9b5ab28fe33487c90",
+  "first_install_via_cmd": true,
+  "uninstall_via_cmd": true,
+  "runtime_sample": "Chapter 1 played the generated Chinese cutscene in the isolated game.",
+  "download_in_replay": "Verified tool cache; pinned upstream download and archive digest checked separately."
+}
