@@ -1,2 +1,4 @@
 *_text.csv -text
 *_text_translated.csv -text
+
+*.mapping.json -text
